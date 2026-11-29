@@ -1,0 +1,1042 @@
+<!doctype html>\n<html lang="fr"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Comparatif sourcé de maisons sur l'Île de Ré du 10 au 17 juillet 2027.">
+  <title>Locations Île de Ré — 10–17 juillet 2027</title>
+  <style>
+    :root { --ink:#153631; --sea:#087477; --sea2:#075256; --sand:#f6f1e5; --paper:#fffdf7; --line:#d7dfd8; --muted:#62716d; --red:#a23e34; --redbg:#fff0eb; --amber:#7d5708; --amberbg:#fff5d8; --green:#216b55; --greenbg:#e6f4ed; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:linear-gradient(180deg,#eaf6f3 0,#f6f1e5 430px); color:var(--ink); font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif; }
+    a { color:var(--sea2); font-weight:750; }
+    button,select { font:inherit; }
+    .page { width:min(1500px,calc(100% - 28px)); margin:auto; padding:42px 0 70px; }
+    header { display:grid; grid-template-columns:1fr auto; align-items:end; gap:24px; margin-bottom:26px; }
+    .eyebrow { margin:0 0 8px; color:var(--sea); font-size:.76rem; font-weight:850; letter-spacing:.15em; text-transform:uppercase; }
+    h1 { max-width:900px; margin:0; font:500 clamp(2.5rem,5vw,5rem)/.98 Georgia,serif; letter-spacing:-.045em; }
+    .lead { max-width:800px; margin:17px 0 0; color:var(--muted); font-size:1.03rem; line-height:1.6; }
+    .date { min-width:220px; padding:20px; background:var(--ink); color:white; border-radius:19px 19px 4px 19px; }
+    .date b,.date span { display:block; } .date b { font:700 1.35rem Georgia,serif; } .date span { margin-top:6px; color:#bedbd5; }
+    .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:11px; margin-bottom:22px; }
+    .stat { padding:16px 18px; background:rgba(255,253,247,.88); border:1px solid #cddbd5; border-radius:15px; }
+    .stat b { display:block; font:700 1.65rem Georgia,serif; } .stat span { color:var(--muted); font-size:.84rem; }
+    .notice { display:flex; gap:14px; padding:18px 20px; margin-bottom:13px; background:var(--redbg); border:1px solid #efc2ba; border-radius:15px; }
+    .notice i { flex:0 0 31px; display:grid; height:31px; place-items:center; background:var(--red); color:#fff; border-radius:50%; font-style:normal; font-weight:900; }
+    .notice h2,.notice p { margin:0; } .notice h2 { font:700 1.23rem Georgia,serif; } .notice p { margin-top:5px; line-height:1.52; }
+    .criteria { display:flex; flex-wrap:wrap; gap:7px; margin:0 0 23px; padding:0; list-style:none; }
+    .criteria li { padding:7px 10px; background:#dff0ea; border-radius:999px; color:var(--sea2); font-size:.8rem; font-weight:750; }
+    .toolbar { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:14px 16px; background:var(--paper); border:1px solid var(--line); border-bottom:0; border-radius:16px 16px 0 0; }
+    .toolbar p { margin:0; color:var(--muted); font-size:.84rem; }
+    .toolbar label { color:var(--muted); font-size:.82rem; font-weight:750; }
+    select { margin-left:6px; padding:7px 28px 7px 9px; background:white; border:1px solid var(--line); border-radius:8px; color:var(--ink); }
+    .toolbar-actions { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+    .action-button { padding:8px 11px; border:1px solid var(--sea); border-radius:8px; background:white; color:var(--sea2); cursor:pointer; font-size:.78rem; font-weight:800; }
+    .action-button:hover,.action-button:focus-visible { background:#e4f3ee; }
+    .action-button.primary { background:var(--sea); color:white; }
+    .save-status { min-height:1.2em; color:var(--muted); font-size:.76rem; }
+    .selection-label { display:inline-flex; gap:6px; align-items:center; margin-top:10px; color:var(--sea2); font-size:.78rem; font-weight:800; }
+    .selection-label input { width:17px; height:17px; accent-color:var(--sea); }
+    .selection-count { color:var(--sea2); font-weight:800; }
+    .rank-select { width:52px; margin:0; padding:7px 3px; }
+    .rank-cell,.rank-heading { padding-left:6px; padding-right:6px; }
+    .exported-view .toolbar-actions,.exported-view .selection-label,.exported-view .edit-comment,.exported-view .comment-editor { display:none!important; }
+    .comment-editor { margin-top:10px; padding:10px; background:#f3f8f5; border:1px solid var(--line); border-radius:10px; }
+    .comment-editor textarea { width:100%; min-height:110px; resize:vertical; padding:9px; border:1px solid #aebdb6; border-radius:7px; color:var(--ink); font:inherit; line-height:1.45; }
+    .comment-actions { display:flex; flex-wrap:wrap; gap:7px; margin-top:7px; }
+    .wrap { max-width:100%; overflow:auto; background:var(--paper); border:1px solid var(--line); border-radius:0 0 16px 16px; box-shadow:0 18px 48px #15363118; overscroll-behavior-inline:contain; scrollbar-gutter:stable; }
+    table { width:100%; min-width:1400px; table-layout:fixed; border-collapse:collapse; }
+    th,td { padding:14px; border-bottom:1px solid var(--line); vertical-align:top; text-align:left; }
+    th { position:sticky; top:0; z-index:1; background:#ecf4f0; color:var(--sea2); font-size:.7rem; letter-spacing:.035em; text-transform:uppercase; }
+    th button { padding:0; border:0; background:none; color:inherit; cursor:pointer; font:inherit; font-weight:850; letter-spacing:inherit; text-transform:inherit; }
+    tbody tr:last-child td { border-bottom:0; } tbody tr:hover { background:#f7faf7; }
+    td { overflow-wrap:anywhere; font-size:.83rem; line-height:1.5; } td strong { display:block; margin-bottom:5px; font:700 1rem Georgia,serif; }
+    .listing { min-width:240px; } .money { white-space:normal; } .money strong { color:var(--sea2); font-family:inherit; }
+    th:nth-child(1),td:nth-child(1) { width:5%; }
+    th:nth-child(2),td:nth-child(2) { width:12%; }
+    th:nth-child(3),td:nth-child(3) { width:7%; }
+    th:nth-child(4),td:nth-child(4) { width:8%; }
+    th:nth-child(5),td:nth-child(5) { width:8%; }
+    th:nth-child(6),td:nth-child(6) { width:10%; }
+    th:nth-child(7),td:nth-child(7) { width:9%; }
+    th:nth-child(8),td:nth-child(8) { width:6%; }
+    th:nth-child(9),td:nth-child(9) { width:9%; }
+    th:nth-child(10),td:nth-child(10) { width:9%; }
+    th:nth-child(11),td:nth-child(11) { width:9%; }
+    th:nth-child(12),td:nth-child(12) { width:8%; }
+    .muted { color:var(--muted); }
+    .status { display:inline-block; padding:5px 7px; border-radius:7px; background:var(--redbg); color:var(--red); font-size:.72rem; font-weight:850; }
+    .status.confirm { background:var(--amberbg); color:var(--amber); } .status.ok { background:var(--greenbg); color:var(--green); }
+    details { margin-top:7px; } summary { cursor:pointer; color:var(--sea2); font-weight:750; }
+    .notes,.method { margin-top:20px; padding:18px 20px; background:rgba(255,253,247,.86); border:1px solid var(--line); border-radius:15px; }
+    .notes h2,.method h2 { margin:0 0 8px; font:700 1.2rem Georgia,serif; }
+    .notes ul,.method p { margin:6px 0; color:var(--muted); line-height:1.55; font-size:.86rem; }
+    @media(max-width:1100px) {
+      .wrap { overflow-x:auto; border:0; background:transparent; box-shadow:none; }
+      table,tbody { display:block; width:100%; min-width:0; }
+      thead { display:none; }
+      tbody { display:grid; gap:14px; }
+      tbody tr { display:grid; grid-template-columns:1fr 1fr; overflow:hidden; background:var(--paper); border:1px solid var(--line); border-radius:16px; box-shadow:0 10px 30px #15363112; }
+      tbody td { display:block; width:auto!important; min-width:0; padding:11px 13px; border-bottom:1px solid var(--line)!important; }
+      tbody td::before { content:attr(data-label); display:block; margin-bottom:4px; color:var(--sea2); font-size:.68rem; font-weight:850; letter-spacing:.035em; text-transform:uppercase; }
+      tbody td:nth-child(1),tbody td:nth-child(2) { grid-column:1 / -1; padding:16px; background:#ecf4f0; }
+      tbody td:nth-child(2)::before { display:none; }
+      tbody td:last-child { grid-column:1 / -1; border-bottom:0!important; }
+    }
+    @media(max-width:780px) { header { grid-template-columns:1fr; } .stats { grid-template-columns:1fr 1fr; } .toolbar { align-items:flex-start; flex-direction:column; } }
+    @media(max-width:520px) { .page { width:calc(100% - 18px); padding-top:25px; } .stats { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body class="exported-view">
+<main class="page">
+  <header>
+    <div>
+      <p class="eyebrow">Recherche Île de Ré</p>
+      <h1>Une maison, sept nuits, six personnes.</h1>
+      <p class="lead">Sélection sourcée pour le 10 au 17 juillet 2027. Contrôle réalisé le 28 novembre 2026 : une disponibilité ou un tarif affiché ne vaut jamais réservation définitive.</p>
+    </div>
+    <div class="date"><b>10 → 17 juillet 2027</b><span>7 nuits · samedi à samedi</span></div>
+  </header>
+
+  <section class="stats" aria-label="Résumé">
+    <div class="stat"><b>15</b><span>annonces disponibles sélectionnées</span></div>
+    <div class="stat"><b>11</b><span>éligibles immédiatement à comparer</span></div>
+    <div class="stat"><b>1 850 €</b><span>plafond, linge exclu</span></div>
+    <div class="stat"><b>Toute l’île</b><span>aire de recherche</span></div>
+  </section>
+
+  <section class="notice" aria-labelledby="result">
+    <i aria-hidden="true">!</i>
+    <div><h2 id="result">Onze maisons éligibles et quatre quasi-correspondances</h2><p>Les recherches ont été lancées depuis les formulaires des plateformes sur toute l’Île de Ré, pour le 10 au 17 juillet 2027 et 6 personnes. Les annonces sont datées et disponibles ; les confirmations restantes portent surtout sur le regroupement des lits, le second WC ou la preuve photographique du parking.</p></div>
+  </section>
+
+  <ul class="criteria" aria-label="Critères obligatoires">
+    <li>Maison entière</li>    <li>6 personnes</li><li>3 chambres</li><li>2 lits simples, confirmation possible</li><li>2 WC préférés, 1 accepté</li><li>Parking sur place</li><li>≤ 1 850 €</li><li>Disponibilité 2027</li>
+  </ul>
+
+  <section aria-labelledby="compare-title">
+    <h2 id="compare-title" hidden="">Comparatif</h2>
+    <div class="toolbar">
+      <p><b id="count">15 pistes</b> · <span id="rank-instructions">choisissez un rang pour déplacer l’annonce ; cliquez sur « Rang » pour trier</span></p>
+      <div class="toolbar-actions">
+        <label>Afficher <select id="filter"><option value="all">toutes les pistes</option><option value="eligible">11 éligibles</option><option value="confirm">4 quasi-correspondances</option><option value="budget">prix visible ≤ 1 850 €</option><option value="priority">zones prioritaires</option></select></label>
+        <span id="selection-count" class="selection-count">12 annonces cochées</span>
+        <button id="select-visible" class="action-button" type="button">Cocher les annonces visibles</button>
+        <button id="clear-selection" class="action-button" type="button">Tout décocher</button>
+        <button id="export-html" class="action-button primary" type="button">Télécharger les annonces cochées</button>
+        <button id="reset-comments" class="action-button" type="button">Réinitialiser mes commentaires</button>
+        <span id="save-status" class="save-status" role="status" aria-live="polite">Classement enregistré dans ce navigateur.</span>
+      </div>
+    </div>
+    <div class="wrap">
+      <table aria-label="Comparatif des locations disponibles">
+        <thead><tr>
+          <th class="rank-heading"><button data-sort="rank">Rang ↕</button></th>
+          <th><button data-sort="title">Annonce ↕</button></th>
+          <th><button data-sort="location">Localisation ↕</button></th>
+          <th><button data-sort="status">Statut ↕</button></th>
+          <th>Capacité &amp; eaux</th>
+          <th>Configuration lits</th>
+          <th><button data-sort="price">Prix total ↕</button></th>
+          <th><button data-sort="night">Prix / nuit ↕</button></th>
+          <th>Parking &amp; preuves</th>
+          <th>Extérieur, vélos &amp; rangement</th>
+          <th>Avis clients</th>
+          <th>Commentaire</th>
+        </tr></thead>
+        <tbody id="rows"><tr><td class="rank-cell" data-label="Rang"><select class="rank-select" data-index="10" aria-label="Rang : Maison Opaline"><option value="1" selected="">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option></select></td><td class="listing" data-label="Annonce"><label class="selection-label"><input class="export-selection" type="checkbox" data-url="https://www.ilederelocation.com/accommodation/maison-opaline/" checked=""> Inclure dans l’export</label><strong><a href="https://www.ilederelocation.com/accommodation/maison-opaline/" target="_blank" rel="noopener">Maison Opaline</a></strong><span class="muted">Île de Ré Location</span><details><summary>Disponibilité &amp; sources</summary><p>Moteur local, 28/11/2026 : 7 nuits du 10/07 au 17/07/2027</p><p>other_sources : aucune source en doublon trouvée</p><p><a href="https://www.ilederelocation.com/accommodation/maison-opaline/" target="_blank" rel="noopener">Ouvrir la source directe</a></p></details></td><td data-label="Localisation">Sainte-Marie-de-Ré</td><td data-label="Statut"><span class="status ">Éligible · taxe en sus</span></td><td data-label="Capacité &amp; eaux">3 chambres · 2 WC · salle d’eau</td><td data-label="Configuration lits">1 × 160, 1 × 120 + 2 × 90, 2 × 90</td><td class="money" data-label="Prix total"><strong>1 624 € + taxe</strong><span class="muted">Ménage inclus ; taxe de séjour en sus ; linge apporté autorisé</span></td><td class="money" data-label="Prix / nuit"><strong>232 €</strong><span class="muted">moyenne / 7 nuits</span></td><td data-label="Parking &amp; preuves">Deux places sur place annoncées<p><b>Street View :</b> Non vérifiable : 1 rue des Ajoncs est une piste non confirmée pour ce bien. Des voitures sont visibles dans une allée, mais la vue de février 2023 est étiquetée n° 2 et ne permet pas de les attribuer à la maison. Confiance indéterminable. <a href="https://www.google.com/maps/@46.1562449,-1.3378842,11a,75y,82.64h,90t/data=!3m7!1e1!3m5!1sEb38d6f7FBfAis1aZUccrQ!2e0!7i16384!8i8192" target="_blank" rel="noopener">Voir la vue</a></p></td><td data-label="Extérieur, vélos &amp; rangement">Jardin clos, terrasse<p><b>Rangement :</b> Cellier ; stockage vélo non indiqué</p></td><td data-label="Avis clients"><strong>Note indisponible</strong><span>Aucune rubrique publique d’avis repérée sur la fiche de l’agence ; commentaires clients non consultables.</span></td><td data-label="Commentaire"><div class="comment-text">MAISON QUI A L'AIR AGREABLE
+taxe de séjour à rajouter
+Configuration lits et prix adaptés</div><button class="action-button edit-comment" type="button" data-index="10">Modifier</button><div class="comment-editor" hidden=""><textarea aria-label="Commentaire pour Maison Opaline">MAISON QUI A L'AIR AGREABLE
+taxe de séjour à rajouter
+Configuration lits et prix adaptés</textarea><div class="comment-actions"><button class="action-button primary save-comment" type="button" data-index="10">Enregistrer</button><button class="action-button cancel-comment" type="button">Annuler</button></div></div></td></tr><tr><td class="rank-cell" data-label="Rang"><select class="rank-select" data-index="12" aria-label="Rang : Maison Saint-Clément 207601430"><option value="1">1</option><option value="2" selected="">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option></select></td><td class="listing" data-label="Annonce"><label class="selection-label"><input class="export-selection" type="checkbox" data-url="https://www.papvacances.fr/annonce/location-maison-saint-clement-des-baleines-r207601430" checked=""> Inclure dans l’export</label><strong><a href="https://www.papvacances.fr/annonce/location-maison-saint-clement-des-baleines-r207601430" target="_blank" rel="noopener">Maison Saint-Clément 207601430</a></strong><span class="muted">PAP Vacances</span><details><summary>Disponibilité &amp; sources</summary><p>PAP, 28/11/2026 : disponibilité 9–17/07, couvrant toute la période</p><p>other_sources : aucune source en doublon trouvée</p><p><a href="https://www.papvacances.fr/annonce/location-maison-saint-clement-des-baleines-r207601430" target="_blank" rel="noopener">Ouvrir la source directe</a></p></details></td><td data-label="Localisation">Saint-Clément-des-Baleines</td><td data-label="Statut"><span class="status confirm">Quasi · chambre twin absente</span></td><td data-label="Capacité &amp; eaux">6 pers. · 3 chambres · 3 salles de bain · 3 WC</td><td data-label="Configuration lits">3 lits doubles + 1 lit simple ; aucun regroupement de lits séparés visible</td><td class="money" data-label="Prix total"><strong>800 € + frais éventuels</strong><span class="muted">Prix du séjour ; caution 300 € ; autres frais non chiffrés</span></td><td class="money" data-label="Prix / nuit"><strong>114 €</strong><span class="muted">moyenne / 7 nuits</span></td><td data-label="Parking &amp; preuves">Garage annoncé ; capacité automobile à confirmer<p><b>Street View :</b> Non vérifiable : adresse non publiée, garage non localisé. Confiance indéterminable.</p></td><td data-label="Extérieur, vélos &amp; rangement">Jardin clos, terrasse<p><b>Rangement :</b> Garage</p></td><td data-label="Avis clients"><strong>5/5 · 4 appréciations au total</strong><span>Avis lus : aucun en 2025, 4 en 2026. Qualités : maison propre, confortable, bien équipée et calme, proche du village, du marché et de la plage ; accueil sympathique. Aucun défaut concret mentionné dans ces avis.</span></td><td data-label="Commentaire"><div class="comment-text">A L'EXTREME OUEST DE L'ILE
+Prix très attractif, sanitaires excellents ; une chambre twin manque ou doit être adaptée.</div><button class="action-button edit-comment" type="button" data-index="12">Modifier</button><div class="comment-editor" hidden=""><textarea aria-label="Commentaire pour Maison Saint-Clément 207601430">A L'EXTREME OUEST DE L'ILE
+Prix très attractif, sanitaires excellents ; une chambre twin manque ou doit être adaptée.</textarea><div class="comment-actions"><button class="action-button primary save-comment" type="button" data-index="12">Enregistrer</button><button class="action-button cancel-comment" type="button">Annuler</button></div></div></td></tr><tr><td class="rank-cell" data-label="Rang"><select class="rank-select" data-index="7" aria-label="Rang : Superbe jardin intra-muros"><option value="1">1</option><option value="2">2</option><option value="3" selected="">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option></select></td><td class="listing" data-label="Annonce"><label class="selection-label"><input class="export-selection" type="checkbox" data-url="https://www.abritel.fr/location-vacances/p2299708?chkin=2027-07-10&amp;chkout=2027-07-17&amp;adults=6&amp;currency=EUR" checked=""> Inclure dans l’export</label><strong><a href="https://www.abritel.fr/location-vacances/p2299708?chkin=2027-07-10&amp;chkout=2027-07-17&amp;adults=6&amp;currency=EUR" target="_blank" rel="noopener">Superbe jardin intra-muros</a></strong><span class="muted">Abritel</span><details><summary>Disponibilité &amp; sources</summary><p>Abritel, 28/11/2026 : « Vos dates sont disponibles »</p><p>other_sources : aucune source en doublon trouvée</p><p><a href="https://www.abritel.fr/location-vacances/p2299708?chkin=2027-07-10&amp;chkout=2027-07-17&amp;adults=6&amp;currency=EUR" target="_blank" rel="noopener">Ouvrir la source directe</a></p></details></td><td data-label="Localisation">Saint-Martin-de-Ré</td><td data-label="Statut"><span class="status confirm">Quasi · lits et sanitaires à confirmer</span></td><td data-label="Capacité &amp; eaux">8 pers. · 3 chambres · SDB/WC non restitués dans l’extrait</td><td data-label="Configuration lits">5 lits ; chambre aux lits séparés à confirmer avec l’hôte</td><td class="money" data-label="Prix total"><strong>1 335 € tout compris</strong><span class="muted">Taxes et frais compris sur l’affichage Abritel</span></td><td class="money" data-label="Prix / nuit"><strong>191 €</strong><span class="muted">moyenne / 7 nuits</span></td><td data-label="Parking &amp; preuves">Garage pour 1 voiture annoncé<p><b>Street View :</b> Non vérifiable : adresse indiquée par une fiche liée, 3 rue du Rempart. La vue d’août 2025 montre des portes fermées, sans place intérieure visible ni attribution certaine des portes. Confiance indéterminable. <a href="https://www.google.com/maps/@46.1997147,-1.3671564,16a,75y,40.29h,90t/data=!3m7!1e1!3m5!1sD77zRBvwGft8bWvA5EDFAQ!2e0!7i16384!8i8192" target="_blank" rel="noopener">Voir la vue</a></p></td><td data-label="Extérieur, vélos &amp; rangement">Jardin entièrement clos, 2 vérandas<p><b>Rangement :</b> Garage</p></td><td data-label="Avis clients"><strong>9,2/10 · 11 avis au total</strong><span>Séjours 2025 : 4 évaluations ; 2026 : 2, dont une note sans texte et un commentaire réduit à « No ». Qualités : jardin sans vis-à-vis, calme, proximité du port, cuisine équipée et accueil. Réserve : une cliente trouve la maison un peu vieillotte. Les 11 avis ont été chargés ; les dates indiquées sont celles des séjours, pas nécessairement des publications.</span></td><td data-label="Commentaire"><div class="comment-text">PB POUR GARER LA DEUXIEME VOITURE 
+SEPARE EN 2 MAISONS; WC OK
+
+Prix et emplacement très favorables ; deux confirmations techniques requises.</div><button class="action-button edit-comment" type="button" data-index="7">Modifier</button><div class="comment-editor" hidden=""><textarea aria-label="Commentaire pour Superbe jardin intra-muros">PB POUR GARER LA DEUXIEME VOITURE 
+SEPARE EN 2 MAISONS; WC OK
+
+Prix et emplacement très favorables ; deux confirmations techniques requises.</textarea><div class="comment-actions"><button class="action-button primary save-comment" type="button" data-index="7">Enregistrer</button><button class="action-button cancel-comment" type="button">Annuler</button></div></div></td></tr><tr><td class="rank-cell" data-label="Rang"><select class="rank-select" data-index="1" aria-label="Rang : Rose Trémières"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4" selected="">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option></select></td><td class="listing" data-label="Annonce"><label class="selection-label"><input class="export-selection" type="checkbox" data-url="https://www.papvacances.fr/annonce/location-maison-rivedoux-plage-17940-r208005156" checked=""> Inclure dans l’export</label><strong><a href="https://www.papvacances.fr/annonce/location-maison-rivedoux-plage-17940-r208005156" target="_blank" rel="noopener">Rose Trémières</a></strong><span class="muted">PAP Vacances</span><details><summary>Disponibilité &amp; sources</summary><p>PAP, 28/11/2026 : période 10–17/07/2027 affichée disponible</p><p>other_sources : aucune source en doublon trouvée</p><p><a href="https://www.papvacances.fr/annonce/location-maison-rivedoux-plage-17940-r208005156" target="_blank" rel="noopener">Ouvrir la source directe</a></p></details></td><td data-label="Localisation">Rivedoux-Plage</td><td data-label="Statut"><span class="status ">Éligible · lits séparés explicites</span></td><td data-label="Capacité &amp; eaux">6 pers. · 3 chambres · 2 salles de bain · 2 WC</td><td data-label="Configuration lits">2 lits doubles + 2 lits simples explicitement décrits ; vérifier qu’ils sont dans une même chambre</td><td class="money" data-label="Prix total"><strong>1 433 €</strong><span class="muted">1 300 € + ménage obligatoire 70 € + taxe de séjour 63 €</span></td><td class="money" data-label="Prix / nuit"><strong>205 €</strong><span class="muted">moyenne / 7 nuits</span></td><td data-label="Parking &amp; preuves">Parking privé annoncé<p><b>Street View :</b> Non vérifiable : adresse possible au 121 rue du Comte-d’Hastrel, mais correspondance non prouvée. Des voitures sont visibles dans la rue, sans place attribuable au bien. Vue d’août 2025, étiquetée n° 111. Confiance indéterminable. <a href="https://www.google.com/maps/@46.1591217,-1.2764045,5a,75y,140.49h,90t/data=!3m7!1e1!3m5!1sfd_i35aACqBQ8Iyw1lheGw!2e0!7i16384!8i8192" target="_blank" rel="noopener">Voir la vue</a></p></td><td data-label="Extérieur, vélos &amp; rangement">Cour, jardin, terrasse ; vélos non mentionnés<p><b>Rangement :</b> Garage ou abri non précisé</p></td><td data-label="Avis clients"><strong>Note non affichée</strong><span>Aucune appréciation publiée visible sur la fiche PAP ; aucun avis client à résumer.</span></td><td data-label="Commentaire"><div class="comment-text">A l'EXTREME OUEST DE L'ILE
+Très bonne adéquation au budget et aux sanitaires ; confirmer le regroupement des lits.</div><button class="action-button edit-comment" type="button" data-index="1">Modifier</button><div class="comment-editor" hidden=""><textarea aria-label="Commentaire pour Rose Trémières">A l'EXTREME OUEST DE L'ILE
+Très bonne adéquation au budget et aux sanitaires ; confirmer le regroupement des lits.</textarea><div class="comment-actions"><button class="action-button primary save-comment" type="button" data-index="1">Enregistrer</button><button class="action-button cancel-comment" type="button">Annuler</button></div></div></td></tr><tr><td class="rank-cell" data-label="Rang"><select class="rank-select" data-index="11" aria-label="Rang : Maison Saline"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5" selected="">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option></select></td><td class="listing" data-label="Annonce"><label class="selection-label"><input class="export-selection" type="checkbox" data-url="https://www.ilederelocation.com/accommodation/maison-saline-2/" checked=""> Inclure dans l’export</label><strong><a href="https://www.ilederelocation.com/accommodation/maison-saline-2/" target="_blank" rel="noopener">Maison Saline</a></strong><span class="muted">Île de Ré Location</span><details><summary>Disponibilité &amp; sources</summary><p>Moteur local, 28/11/2026 : 7 nuits du 10/07 au 17/07/2027</p><p>other_sources : aucune source en doublon trouvée</p><p><a href="https://www.ilederelocation.com/accommodation/maison-saline-2/" target="_blank" rel="noopener">Ouvrir la source directe</a></p></details></td><td data-label="Localisation">La Flotte-en-Ré</td><td data-label="Statut"><span class="status ">Éligible · taxe en sus</span></td><td data-label="Capacité &amp; eaux">3 chambres · 2 WC · salles d’eau à confirmer</td><td data-label="Configuration lits">4 lits simples séparables + 1 lit double</td><td class="money" data-label="Prix total"><strong>1 791 € + taxe</strong><span class="muted">Ménage inclus ; linge optionnel, non compté ; taxe de séjour en sus</span></td><td class="money" data-label="Prix / nuit"><strong>256 €</strong><span class="muted">moyenne / 7 nuits</span></td><td data-label="Parking &amp; preuves">Parking privatif clos annoncé<p><b>Street View :</b> Non vérifiable : 1 rue du Parc est une piste non confirmée pour ce bien. La vue de septembre 2025 montre une façade, mais pas la cour annoncée. Confiance indéterminable. <a href="https://www.google.com/maps/@46.1856457,-1.3258562,7a,75y,62.33h,90t/data=!3m7!1e1!3m5!1sgt0kz2JftIhVKZijovU8bQ!2e0!7i16384!8i8192" target="_blank" rel="noopener">Voir la vue</a></p></td><td data-label="Extérieur, vélos &amp; rangement">Grande terrasse<p><b>Rangement :</b> Local vélo sécurisé</p></td><td data-label="Avis clients"><strong>Note indisponible</strong><span>Aucune rubrique publique d’avis repérée sur la fiche de l’agence ; commentaires clients non consultables.</span></td><td data-label="Commentaire"><div class="comment-text">VERIFIER PARKING</div><button class="action-button edit-comment" type="button" data-index="11">Modifier</button><div class="comment-editor" hidden=""><textarea aria-label="Commentaire pour Maison Saline">VERIFIER PARKING</textarea><div class="comment-actions"><button class="action-button primary save-comment" type="button" data-index="11">Enregistrer</button><button class="action-button cancel-comment" type="button">Annuler</button></div></div></td></tr><tr><td class="rank-cell" data-label="Rang"><select class="rank-select" data-index="0" aria-label="Rang : Family-friendly house on Ré"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6" selected="">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option></select></td><td class="listing" data-label="Annonce"><label class="selection-label"><input class="export-selection" type="checkbox" data-url="https://www.airbnb.com/rooms/952762192451895301?adults=6&amp;check_in=2027-07-10&amp;check_out=2027-07-17&amp;currency=EUR" checked=""> Inclure dans l’export</label><strong><a href="https://www.airbnb.com/rooms/952762192451895301?adults=6&amp;check_in=2027-07-10&amp;check_out=2027-07-17&amp;currency=EUR" target="_blank" rel="noopener">Family-friendly house on Ré</a></strong><span class="muted">Airbnb</span><details><summary>Disponibilité &amp; sources</summary><p>Airbnb, 28/11/2026 : dates et 6 voyageurs saisis ; disponible jusqu’à l’étape « Réserver »</p><p>other_sources : aucune source en doublon trouvée</p><p><a href="https://www.airbnb.com/rooms/952762192451895301?adults=6&amp;check_in=2027-07-10&amp;check_out=2027-07-17&amp;currency=EUR" target="_blank" rel="noopener">Ouvrir la source directe</a></p></details></td><td data-label="Localisation">Le Bois-Plage-en-Ré</td><td data-label="Statut"><span class="status ">Éligible · 1 WC à confirmer</span></td><td data-label="Capacité &amp; eaux">6 pers. · 3 chambres · 1 salle d’eau · 1 WC probable</td><td data-label="Configuration lits">Queen, double, lit simple et superposés ; 6 couchages, confirmation de la chambre twin requise</td><td class="money" data-label="Prix total"><strong>930,05 € tout compris</strong><span class="muted">976 € − 91 € de remise + 45,05 € de taxes ; aucun service/ménage séparé affiché</span></td><td class="money" data-label="Prix / nuit"><strong>133 €</strong><span class="muted">moyenne / 7 nuits</span></td><td data-label="Parking &amp; preuves">Parking gratuit sur terrain annoncé ; photo dédiée non identifiée<p><b>Street View :</b> Non vérifiable : adresse masquée, maison non localisée. Confiance indéterminable.</p></td><td data-label="Extérieur, vélos &amp; rangement">Jardin clos, pergola, terrasse, barbecue ; vélos dans le jardin<p><b>Rangement :</b> Rangement vélos dans jardin ; abri/garage non mentionné</p></td><td data-label="Avis clients"><strong>4,68/5 · 41 avis au total</strong><span>Avis lus : 16 en 2025 et 17 en 2026. Qualités : proximité plage, marché et commerces, jardin clos, terrasse ombragée, équipement et hôte souvent réactive. Défauts récurrents : fourmis dans la maison et le jardin ; un client juge la réponse insuffisante. Autres réserves : cuisine et salle de bain vieillissantes, jardin différent des photos et vaisselle dont la propreté est mise en doute.</span></td><td data-label="Commentaire"><div class="comment-text">COMBIEN DE WC? MANQUE DES PHOTOS. PB DE FOURMIS; PARKING?Meilleur prix de la sélection. WC unique pénalisé et disposition exacte des lits à confirmer.</div><button class="action-button edit-comment" type="button" data-index="0">Modifier</button><div class="comment-editor" hidden=""><textarea aria-label="Commentaire pour Family-friendly house on Ré">COMBIEN DE WC? MANQUE DES PHOTOS. PB DE FOURMIS; PARKING?Meilleur prix de la sélection. WC unique pénalisé et disposition exacte des lits à confirmer.</textarea><div class="comment-actions"><button class="action-button primary save-comment" type="button" data-index="0">Enregistrer</button><button class="action-button cancel-comment" type="button">Annuler</button></div></div></td></tr><tr><td class="rank-cell" data-label="Rang"><select class="rank-select" data-index="5" aria-label="Rang : Maison Île de Ré"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7" selected="">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option></select></td><td class="listing" data-label="Annonce"><label class="selection-label"><input class="export-selection" type="checkbox" data-url="https://www.airbnb.com/rooms/38528613?adults=6&amp;check_in=2027-07-10&amp;check_out=2027-07-17&amp;currency=EUR" checked=""> Inclure dans l’export</label><strong><a href="https://www.airbnb.com/rooms/38528613?adults=6&amp;check_in=2027-07-10&amp;check_out=2027-07-17&amp;currency=EUR" target="_blank" rel="noopener">Maison Île de Ré</a></strong><span class="muted">Airbnb</span><details><summary>Disponibilité &amp; sources</summary><p>Airbnb, 28/11/2026 : disponible pour les dates saisies</p><p>other_sources : aucune source en doublon trouvée</p><p><a href="https://www.airbnb.com/rooms/38528613?adults=6&amp;check_in=2027-07-10&amp;check_out=2027-07-17&amp;currency=EUR" target="_blank" rel="noopener">Ouvrir la source directe</a></p></details></td><td data-label="Localisation">Loix</td><td data-label="Statut"><span class="status confirm">Quasi · lits séparés à organiser</span></td><td data-label="Capacité &amp; eaux">6 pers. · 3 chambres · 2 salles d’eau · 2 WC</td><td data-label="Configuration lits">3 lits doubles 140 ; aucune chambre twin actuellement annoncée</td><td class="money" data-label="Prix total"><strong>1 679,30 € tout compris</strong><span class="muted">1 610 € + 69,30 € de taxes</span></td><td class="money" data-label="Prix / nuit"><strong>240 €</strong><span class="muted">moyenne / 7 nuits</span></td><td data-label="Parking &amp; preuves">2 voitures dans une cour clôturée annoncées<p><b>Street View :</b> Non vérifiable : adresse masquée, cour non localisée. Confiance indéterminable.</p></td><td data-label="Extérieur, vélos &amp; rangement">Grands jardins, 2 terrasses, vélos garables<p><b>Rangement :</b> Garage exclu du logement ; cour sécurisée</p></td><td data-label="Avis clients"><strong>4,85/5 · 41 avis au total</strong><span>Avis lus : 3 en 2025 et 4 en 2026. Qualités : jardin, terrasse, calme, propreté, maison fonctionnelle, accueil et localisation. Réserves d’une cliente : lit grinçant, linge et consommables à prévoir, informations peu claires concernant le lave-vaisselle.</span></td><td data-label="Commentaire"><div class="comment-text">Excellent profil parking/WC, mais 3 chambre double</div><button class="action-button edit-comment" type="button" data-index="5">Modifier</button><div class="comment-editor" hidden=""><textarea aria-label="Commentaire pour Maison Île de Ré">Excellent profil parking/WC, mais 3 chambre double</textarea><div class="comment-actions"><button class="action-button primary save-comment" type="button" data-index="5">Enregistrer</button><button class="action-button cancel-comment" type="button">Annuler</button></div></div></td></tr><tr><td class="rank-cell" data-label="Rang"><select class="rank-select" data-index="14" aria-label="Rang : Fleur de Sel"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8" selected="">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option></select></td><td class="listing" data-label="Annonce"><label class="selection-label"><input class="export-selection" type="checkbox" data-url="https://www.papvacances.fr/annonce/location-maison-ile-de-re-la-flotte-r207704758" checked=""> Inclure dans l’export</label><strong><a href="https://www.papvacances.fr/annonce/location-maison-ile-de-re-la-flotte-r207704758" target="_blank" rel="noopener">Fleur de Sel</a></strong><span class="muted">PAP Vacances</span><details><summary>Disponibilité &amp; sources</summary><p>PAP, 28/11/2026 : période 10–17/07 affichée</p><p>other_sources : aucune source en doublon trouvée</p><p><a href="https://www.papvacances.fr/annonce/location-maison-ile-de-re-la-flotte-r207704758" target="_blank" rel="noopener">Ouvrir la source directe</a></p></details></td><td data-label="Localisation">La Flotte-en-Ré</td><td data-label="Statut"><span class="status ">Éligible · SDB à préciser</span></td><td data-label="Capacité &amp; eaux">6 pers. · 3 chambres · 2 WC · salle de bain non précisée</td><td data-label="Configuration lits">2 lits doubles + 2 lits simples ; regroupement à confirmer</td><td class="money" data-label="Prix total"><strong>1 733 €</strong><span class="muted">1 600 € + ménage 70 € + taxe 63 €</span></td><td class="money" data-label="Prix / nuit"><strong>248 €</strong><span class="muted">moyenne / 7 nuits</span></td><td data-label="Parking &amp; preuves">Stationnement privé extérieur à proximité immédiate annoncé ; garage inaccessible aux voitures<p><b>Street View :</b> Non vérifiable : adresse non publiée, emplacement non localisé. Confiance indéterminable.</p></td><td data-label="Extérieur, vélos &amp; rangement">Jardin/cour privée, terrasse<p><b>Rangement :</b> Garage, inaccessible aux voitures</p></td><td data-label="Avis clients"><strong>Note non affichée</strong><span>Aucune appréciation publiée visible sur la fiche PAP ; aucun avis client à résumer.</span></td><td data-label="Commentaire"><div class="comment-text">PARKING A VERIFIER. 2 WC  ; salle de bain à détailler et lits à confirmer.</div><button class="action-button edit-comment" type="button" data-index="14">Modifier</button><div class="comment-editor" hidden=""><textarea aria-label="Commentaire pour Fleur de Sel">PARKING A VERIFIER. 2 WC  ; salle de bain à détailler et lits à confirmer.</textarea><div class="comment-actions"><button class="action-button primary save-comment" type="button" data-index="14">Enregistrer</button><button class="action-button cancel-comment" type="button">Annuler</button></div></div></td></tr><tr><td class="rank-cell" data-label="Rang"><select class="rank-select" data-index="2" aria-label="Rang : Maison pêcheur Le Bois-Plage"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9" selected="">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option></select></td><td class="listing" data-label="Annonce"><label class="selection-label"><input class="export-selection" type="checkbox" data-url="https://www.papvacances.fr/annonce/location-maison-ile-de-re-r207700283" checked=""> Inclure dans l’export</label><strong><a href="https://www.papvacances.fr/annonce/location-maison-ile-de-re-r207700283" target="_blank" rel="noopener">Maison pêcheur Le Bois-Plage</a></strong><span class="muted">PAP Vacances</span><details><summary>Disponibilité &amp; sources</summary><p>PAP, 28/11/2026 : plages datées couvrant du 10 au 17/07/2027</p><p>other_sources : aucune source en doublon trouvée</p><p><a href="https://www.papvacances.fr/annonce/location-maison-ile-de-re-r207700283" target="_blank" rel="noopener">Ouvrir la source directe</a></p></details></td><td data-label="Localisation">Le Bois-Plage-en-Ré</td><td data-label="Statut"><span class="status ">Éligible · 6 vélos inclus</span></td><td data-label="Capacité &amp; eaux">6 pers. · 3 chambres · 1 salle de bain · 2 WC</td><td data-label="Configuration lits">2 lits doubles + 2 lits simples ; regroupement à confirmer</td><td class="money" data-label="Prix total"><strong>1 540 € tout compris</strong><span class="muted">Tarif PAP tout compris ; ménage et 6 vélos inclus</span></td><td class="money" data-label="Prix / nuit"><strong>220 €</strong><span class="muted">moyenne / 7 nuits</span></td><td data-label="Parking &amp; preuves">Garage indiqué ; capacité automobile à confirmer<p><b>Street View :</b> Non vérifiable : adresse non publiée, maison non localisée. Confiance indéterminable.</p></td><td data-label="Extérieur, vélos &amp; rangement">Terrasse 40 m² ; 6 vélos inclus<p><b>Rangement :</b> Garage/rangement vélos</p></td><td data-label="Avis clients"><strong>Note non affichée</strong><span>Aucune appréciation publiée visible sur la fiche PAP ; aucun avis client à résumer.</span></td><td data-label="Commentaire"><div class="comment-text">LOCATION DU DIMANCHE AU DIMANCHE
+Très bon équipement vélo et deux WC ; confirmer la chambre aux lits séparés.</div><button class="action-button edit-comment" type="button" data-index="2">Modifier</button><div class="comment-editor" hidden=""><textarea aria-label="Commentaire pour Maison pêcheur Le Bois-Plage">LOCATION DU DIMANCHE AU DIMANCHE
+Très bon équipement vélo et deux WC ; confirmer la chambre aux lits séparés.</textarea><div class="comment-actions"><button class="action-button primary save-comment" type="button" data-index="2">Enregistrer</button><button class="action-button cancel-comment" type="button">Annuler</button></div></div></td></tr><tr><td class="rank-cell" data-label="Rang"><select class="rank-select" data-index="3" aria-label="Rang : Maison Clos des Courans"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10" selected="">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option></select></td><td class="listing" data-label="Annonce"><label class="selection-label"><input class="export-selection" type="checkbox" data-url="https://www.airbnb.com/rooms/1307350302954556375?adults=6&amp;check_in=2027-07-10&amp;check_out=2027-07-17&amp;currency=EUR" checked=""> Inclure dans l’export</label><strong><a href="https://www.airbnb.com/rooms/1307350302954556375?adults=6&amp;check_in=2027-07-10&amp;check_out=2027-07-17&amp;currency=EUR" target="_blank" rel="noopener">Maison Clos des Courans</a></strong><span class="muted">Airbnb</span><details><summary>Disponibilité &amp; sources</summary><p>Airbnb, 28/11/2026 : semaine disponible et étape « Réserver » atteinte</p><p>other_sources : aucune source en doublon trouvée</p><p><a href="https://www.airbnb.com/rooms/1307350302954556375?adults=6&amp;check_in=2027-07-10&amp;check_out=2027-07-17&amp;currency=EUR" target="_blank" rel="noopener">Ouvrir la source directe</a></p></details></td><td data-label="Localisation">La Flotte-en-Ré</td><td data-label="Statut"><span class="status ">Éligible · 1 WC</span></td><td data-label="Capacité &amp; eaux">6 pers. · 3 chambres · 1 salle d’eau + WC séparé</td><td data-label="Configuration lits">1 double, 2 lits simples et 1 double ; chambre twin à confirmer</td><td class="money" data-label="Prix total"><strong>1 553,15 € tout compris</strong><span class="muted">1 480 € + 73,15 € de taxes ; frais séparés absents</span></td><td class="money" data-label="Prix / nuit"><strong>222 €</strong><span class="muted">moyenne / 7 nuits</span></td><td data-label="Parking &amp; preuves">3 places privées annoncées<p><b>Street View :</b> Non vérifiable : adresse masquée, emplacement non localisé. Confiance indéterminable.</p></td><td data-label="Extérieur, vélos &amp; rangement">Jardin clos, terrasse, barbecue<p><b>Rangement :</b> Garage absent ; vélos non annoncés</p></td><td data-label="Avis clients"><strong>5/5 · 9 avis au total</strong><span>Avis lus : 4 en 2025 et 5 en 2026. Qualités : logement spacieux, fonctionnel et équipé, jardin et terrasse au calme, literie, proximité du centre, du port et des commerces, accueil réactif. Aucun défaut concret mentionné dans les avis lus.</span></td><td data-label="Commentaire"><div class="comment-text">Très bon stationnement ; un seul WC constitue la pénalité principale.</div><button class="action-button edit-comment" type="button" data-index="3">Modifier</button><div class="comment-editor" hidden=""><textarea aria-label="Commentaire pour Maison Clos des Courans">Très bon stationnement ; un seul WC constitue la pénalité principale.</textarea><div class="comment-actions"><button class="action-button primary save-comment" type="button" data-index="3">Enregistrer</button><button class="action-button cancel-comment" type="button">Annuler</button></div></div></td></tr><tr><td class="rank-cell" data-label="Rang"><select class="rank-select" data-index="9" aria-label="Rang : Maison famille Ars-en-Ré"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11" selected="">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option></select></td><td class="listing" data-label="Annonce"><label class="selection-label"><input class="export-selection" type="checkbox" data-url="https://www.abritel.fr/location-vacances/p6039755a?chkin=2027-07-10&amp;chkout=2027-07-17&amp;adults=6&amp;currency=EUR" checked=""> Inclure dans l’export</label><strong><a href="https://www.abritel.fr/location-vacances/p6039755a?chkin=2027-07-10&amp;chkout=2027-07-17&amp;adults=6&amp;currency=EUR" target="_blank" rel="noopener">Maison famille Ars-en-Ré</a></strong><span class="muted">Abritel</span><details><summary>Disponibilité &amp; sources</summary><p>Abritel, 28/11/2026 : « Vos dates sont disponibles »</p><p>other_sources : aucune source en doublon trouvée</p><p><a href="https://www.abritel.fr/location-vacances/p6039755a?chkin=2027-07-10&amp;chkout=2027-07-17&amp;adults=6&amp;currency=EUR" target="_blank" rel="noopener">Ouvrir la source directe</a></p></details></td><td data-label="Localisation">Ars-en-Ré</td><td data-label="Statut"><span class="status confirm">Quasi · parking à 5 min</span></td><td data-label="Capacité &amp; eaux">6 pers. · 3 chambres · 1 salle de bain · 2 WC</td><td data-label="Configuration lits">2 doubles + 2 simples ; regroupement à confirmer</td><td class="money" data-label="Prix total"><strong>1 726 € tout compris</strong><span class="muted">Taxes et frais compris</span></td><td class="money" data-label="Prix / nuit"><strong>247 €</strong><span class="muted">moyenne / 7 nuits</span></td><td data-label="Parking &amp; preuves">Parking gratuit à 5 min et dépose devant la venelle selon la description ; mention « parking sur place » contradictoire à confirmer<p><b>Street View :</b> Non vérifiable : venelle non identifiée, place non localisée. Confiance indéterminable.</p></td><td data-label="Extérieur, vélos &amp; rangement">Cour fermée ; rangement vélos à l’abri<p><b>Rangement :</b> Rangement vélos abrité</p></td><td data-label="Avis clients"><strong>9,8/10 · 28 avis au total</strong><span>Aucun avis de 2025 ou 2026 identifié : le séjour le plus récent affiché date de juillet 2023. Les 28 avis ont été chargés, mais certains n’affichent pas leur date de publication ; leur année ne peut pas être vérifiée individuellement. Pas de synthèse récente possible.</span></td><td data-label="Commentaire"><div class="comment-text">PAS DE PARKING (A 5MN)Sanitaires et budget favorables ; le stationnement est hors du site.</div><button class="action-button edit-comment" type="button" data-index="9">Modifier</button><div class="comment-editor" hidden=""><textarea aria-label="Commentaire pour Maison famille Ars-en-Ré">PAS DE PARKING (A 5MN)Sanitaires et budget favorables ; le stationnement est hors du site.</textarea><div class="comment-actions"><button class="action-button primary save-comment" type="button" data-index="9">Enregistrer</button><button class="action-button cancel-comment" type="button">Annuler</button></div></div></td></tr><tr><td class="rank-cell" data-label="Rang"><select class="rank-select" data-index="13" aria-label="Rang : Maison Ars 207901635"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12" selected="">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option></select></td><td class="listing" data-label="Annonce"><label class="selection-label"><input class="export-selection" type="checkbox" data-url="https://www.papvacances.fr/annonce/location-maison-ars-en-re-r207901635" checked=""> Inclure dans l’export</label><strong><a href="https://www.papvacances.fr/annonce/location-maison-ars-en-re-r207901635" target="_blank" rel="noopener">Maison Ars 207901635</a></strong><span class="muted">PAP Vacances</span><details><summary>Disponibilité &amp; sources</summary><p>PAP, 28/11/2026 : deux tranches 5–12 et 12–19 juillet couvrent la semaine</p><p>other_sources : aucune source en doublon trouvée</p><p><a href="https://www.papvacances.fr/annonce/location-maison-ars-en-re-r207901635" target="_blank" rel="noopener">Ouvrir la source directe</a></p></details></td><td data-label="Localisation">Ars-en-Ré</td><td data-label="Statut"><span class="status ">Éligible · 1 WC</span></td><td data-label="Capacité &amp; eaux">6 pers. · 3 chambres · 1 salle de bain · 1 WC</td><td data-label="Configuration lits">2 lits doubles + 2 lits simples ; regroupement à confirmer</td><td class="money" data-label="Prix total"><strong>1 250,96 €</strong><span class="muted">PAP 1 114 € + ménage 100 € + taxe 36,96 €</span></td><td class="money" data-label="Prix / nuit"><strong>179 €</strong><span class="muted">moyenne / 7 nuits</span></td><td data-label="Parking &amp; preuves">Garage ou parking annoncé, sans précision<p><b>Street View :</b> Non vérifiable : adresse non publiée, emplacement non localisé. Confiance indéterminable.</p></td><td data-label="Extérieur, vélos &amp; rangement">Jardin, 2 terrasses<p><b>Rangement :</b> Garage ou parking ; rangement à confirmer</p></td><td data-label="Avis clients"><strong>Note non affichée</strong><span>Aucune appréciation publiée visible sur la fiche PAP ; aucun avis client à résumer.</span></td><td data-label="Commentaire"><div class="comment-text">1 WC
+Très bon prix ; seul WC et éventuel séjour scindé à confirmer.</div><button class="action-button edit-comment" type="button" data-index="13">Modifier</button><div class="comment-editor" hidden=""><textarea aria-label="Commentaire pour Maison Ars 207901635">1 WC
+Très bon prix ; seul WC et éventuel séjour scindé à confirmer.</textarea><div class="comment-actions"><button class="action-button primary save-comment" type="button" data-index="13">Enregistrer</button><button class="action-button cancel-comment" type="button">Annuler</button></div></div></td></tr><tr><td class="rank-cell" data-label="Rang"><select class="rank-select" data-index="6" aria-label="Rang : Villa Les Portes"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13" selected="">13</option><option value="14">14</option><option value="15">15</option></select></td><td class="listing" data-label="Annonce"><label class="selection-label"><input class="export-selection" type="checkbox" data-url="https://www.abritel.fr/location-vacances/p1933199a?chkin=2027-07-10&amp;chkout=2027-07-17&amp;adults=6&amp;currency=EUR"> Inclure dans l’export</label><strong><a href="https://www.abritel.fr/location-vacances/p1933199a?chkin=2027-07-10&amp;chkout=2027-07-17&amp;adults=6&amp;currency=EUR" target="_blank" rel="noopener">Villa Les Portes</a></strong><span class="muted">Abritel</span><details><summary>Disponibilité &amp; sources</summary><p>Abritel, 28/11/2026 : « Vos dates sont disponibles » pour 6 personnes</p><p>other_sources : aucune source en doublon trouvée</p><p><a href="https://www.abritel.fr/location-vacances/p1933199a?chkin=2027-07-10&amp;chkout=2027-07-17&amp;adults=6&amp;currency=EUR" target="_blank" rel="noopener">Ouvrir la source directe</a></p></details></td><td data-label="Localisation">Les Portes-en-Ré</td><td data-label="Statut"><span class="status ">Éligible · 1 WC</span></td><td data-label="Capacité &amp; eaux">6 pers. · 3 chambres · 1 salle de bain · 1 WC</td><td data-label="Configuration lits">1 lit 140 + deux chambres comportant 2 lits 90 séparés</td><td class="money" data-label="Prix total"><strong>1 379 € tout compris</strong><span class="muted">Abritel : taxes et frais compris ; linge non fourni</span></td><td class="money" data-label="Prix / nuit"><strong>197 €</strong><span class="muted">moyenne / 7 nuits</span></td><td data-label="Parking &amp; preuves">Parking sur place et garage annoncés ; photo de place fermée signalée<p><b>Street View :</b> Non vérifiable : rue non indiquée, maison non localisée. Confiance indéterminable.</p></td><td data-label="Extérieur, vélos &amp; rangement">Jardin clos 200 m², terrasse ; vélos louables<p><b>Rangement :</b> Garage</p></td><td data-label="Avis clients"><strong>9,6/10 · 54 avis au total</strong><span>Séjours 2025 : 5 évaluations ; 2026 : 8, dont 5 notes sans texte au total. Qualités : maison spacieuse et bien équipée, jardin, calme, commerces et stationnement. Réserve : remplacer le rideau de douche par une paroi vitrée. Liste parcourue jusqu’aux séjours de 2024 ; Abritel affiche surtout les dates de séjour, pas les dates de publication.</span></td><td data-label="Commentaire"><div class="comment-text">NON. Lits séparés 1 WC. Meilleure correspondance explicite aux lits séparés ; seul pénalité : 1 WC.</div><button class="action-button edit-comment" type="button" data-index="6">Modifier</button><div class="comment-editor" hidden=""><textarea aria-label="Commentaire pour Villa Les Portes">NON. Lits séparés 1 WC. Meilleure correspondance explicite aux lits séparés ; seul pénalité : 1 WC.</textarea><div class="comment-actions"><button class="action-button primary save-comment" type="button" data-index="6">Enregistrer</button><button class="action-button cancel-comment" type="button">Annuler</button></div></div></td></tr><tr><td class="rank-cell" data-label="Rang"><select class="rank-select" data-index="4" aria-label="Rang : House 3 bedrooms 10 people"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14" selected="">14</option><option value="15">15</option></select></td><td class="listing" data-label="Annonce"><label class="selection-label"><input class="export-selection" type="checkbox" data-url="https://www.airbnb.com/rooms/50801417?adults=6&amp;check_in=2027-07-10&amp;check_out=2027-07-17&amp;currency=EUR"> Inclure dans l’export</label><strong><a href="https://www.airbnb.com/rooms/50801417?adults=6&amp;check_in=2027-07-10&amp;check_out=2027-07-17&amp;currency=EUR" target="_blank" rel="noopener">House 3 bedrooms 10 people</a></strong><span class="muted">Airbnb</span><details><summary>Disponibilité &amp; sources</summary><p>Airbnb, 28/11/2026 : disponible pour les dates et 6 voyageurs</p><p>other_sources : aucune source en doublon trouvée</p><p><a href="https://www.airbnb.com/rooms/50801417?adults=6&amp;check_in=2027-07-10&amp;check_out=2027-07-17&amp;currency=EUR" target="_blank" rel="noopener">Ouvrir la source directe</a></p></details></td><td data-label="Localisation">La Flotte-en-Ré</td><td data-label="Statut"><span class="status ">Éligible · WC à préciser</span></td><td data-label="Capacité &amp; eaux">10 pers. · 3 chambres · 2 salles d’eau · nombre de WC non explicite</td><td data-label="Configuration lits">1 double + 4 lits simples répartis en deux chambres</td><td class="money" data-label="Prix total"><strong>1 486,23 € tout compris</strong><span class="muted">1 415 € + 71,23 € de taxes</span></td><td class="money" data-label="Prix / nuit"><strong>212 €</strong><span class="muted">moyenne / 7 nuits</span></td><td data-label="Parking &amp; preuves">Garage / place privée pour 1 voiture annoncé<p><b>Street View :</b> Non vérifiable : adresse masquée, maison et garage non localisés. Confiance indéterminable.</p></td><td data-label="Extérieur, vélos &amp; rangement">Jardin clôturé, terrasse, barbecue, piscine partagée<p><b>Rangement :</b> Garage</p></td><td data-label="Avis clients"><strong>4,75/5 · 12 avis au total</strong><span>Avis lus : aucun en 2025, 2 en 2026. Qualités : emplacement, équipement, résidence avec piscine et terrain de pétanque, séjour familial. Réserve : cuisine jugée trop petite pour dix, sans plan de travail ni four.</span></td><td data-label="Commentaire"><div class="comment-text">NON DISPO Deux chambres avec lits simples possibles ; faire confirmer le nombre réel de WC.</div><button class="action-button edit-comment" type="button" data-index="4">Modifier</button><div class="comment-editor" hidden=""><textarea aria-label="Commentaire pour House 3 bedrooms 10 people">NON DISPO Deux chambres avec lits simples possibles ; faire confirmer le nombre réel de WC.</textarea><div class="comment-actions"><button class="action-button primary save-comment" type="button" data-index="4">Enregistrer</button><button class="action-button cancel-comment" type="button">Annuler</button></div></div></td></tr><tr><td class="rank-cell" data-label="Rang"><select class="rank-select" data-index="8" aria-label="Rang : Maison La Flotte 90 m²"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15" selected="">15</option></select></td><td class="listing" data-label="Annonce"><label class="selection-label"><input class="export-selection" type="checkbox" data-url="https://www.abritel.fr/location-vacances/p2488758?chkin=2027-07-10&amp;chkout=2027-07-17&amp;adults=6&amp;currency=EUR"> Inclure dans l’export</label><strong><a href="https://www.abritel.fr/location-vacances/p2488758?chkin=2027-07-10&amp;chkout=2027-07-17&amp;adults=6&amp;currency=EUR" target="_blank" rel="noopener">Maison La Flotte 90 m²</a></strong><span class="muted">Abritel</span><details><summary>Disponibilité &amp; sources</summary><p>Abritel, 28/11/2026 : « Vos dates sont disponibles »</p><p>other_sources : aucune source en doublon trouvée</p><p><a href="https://www.abritel.fr/location-vacances/p2488758?chkin=2027-07-10&amp;chkout=2027-07-17&amp;adults=6&amp;currency=EUR" target="_blank" rel="noopener">Ouvrir la source directe</a></p></details></td><td data-label="Localisation">La Flotte-en-Ré</td><td data-label="Statut"><span class="status ">Éligible · chambre twin à confirmer</span></td><td data-label="Capacité &amp; eaux">6 pers. · 3 chambres · 1 salle de bain · WC non précisés</td><td data-label="Configuration lits">4 lits dont 2 lits une place ; même chambre à confirmer</td><td class="money" data-label="Prix total"><strong>1 659 € tout compris</strong><span class="muted">Taxes et frais compris sur Abritel</span></td><td class="money" data-label="Prix / nuit"><strong>237 €</strong><span class="muted">moyenne / 7 nuits</span></td><td data-label="Parking &amp; preuves">3 places privatives annoncées<p><b>Street View :</b> Non vérifiable : adresse non publiée, emplacement non localisé. Confiance indéterminable.</p></td><td data-label="Extérieur, vélos &amp; rangement">Jardin ; location de vélos possible<p><b>Rangement :</b> Abri/garage non précisé</p></td><td data-label="Avis clients"><strong>8/10 · 2 avis au total</strong><span>2 avis publiés en 2025, aucun en 2026 ; tous lus. Qualités : maison et jardin appréciés, concierge serviable. Réserve : un client estime que l’arrivée aurait pu être mieux préparée et les informations du concierge transmises.</span></td><td data-label="Commentaire"><div class="comment-text">NON même maison qie Clos des courants AIRBNB Parking fort ; confirmer chambre twin et second WC.</div><button class="action-button edit-comment" type="button" data-index="8">Modifier</button><div class="comment-editor" hidden=""><textarea aria-label="Commentaire pour Maison La Flotte 90 m²">NON même maison qie Clos des courants AIRBNB Parking fort ; confirmer chambre twin et second WC.</textarea><div class="comment-actions"><button class="action-button primary save-comment" type="button" data-index="8">Enregistrer</button><button class="action-button cancel-comment" type="button">Annuler</button></div></div></td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="notes">
+    <h2>Actions prioritaires avant toute réservation</h2>
+    <ul>
+      <li>Prépriorité : Villa Les Portes, Rose Trémières, Maison pêcheur Le Bois-Plage, Clos des Courans et Family-friendly house.</li>
+      <li>Pour chaque option retenue, demander que les deux lits séparés soient dans la même chambre et restent configurés ainsi au séjour.</li>
+      <li>Confirmer le nombre exact de WC quand il n’est pas explicitement affiché.</li>
+      <li>Vérifier au moment du devis le total final avec taxe de séjour et, si nécessaire, la taille de la place pour une voiture/fourgon.</li>
+    </ul>
+  </section>
+
+  <section class="method" aria-labelledby="method">
+    <h2 id="method">Méthode et limites</h2>
+    <p>Contrôle interactif du 28 novembre 2026. Quatre recherches indépendantes ont rempli les formulaires pour toute l’Île de Ré : Abritel (28 fiches ouvertes), Airbnb (24 cartes puis 12 fiches), Booking/PAP (25 résultats Booking et deux pages PAP) et plateformes locales/LeBonCoin (formulaires et calendriers datés).</p>
+    <p>Critères appliqués : maison/villa entière, 6 personnes, au moins 3 chambres, 10–17 juillet 2027, total inférieur ou égal à 1 850 €. Un seul WC ou une configuration de lits non détaillée est conservé en quasi-correspondance ; il n’est pas présenté comme confirmé. Parking sur place suffisant, sans exiger une propriété privative.</p>
+    <p>Parking : vérification des annonces et des vues Street View le 29 novembre 2026. « Non vérifiable » signifie qu’aucune place visible n’a pu être attribuée avec certitude à la maison ; cela ne signifie pas qu’il n’y en a pas. Les images datées ne prouvent ni l’autorisation ni la disponibilité actuelle du stationnement.</p>
+    <p>Avis clients : notes globales et commentaires relevés le 29 novembre 2026 sur les fiches des offres. Les synthèses portent sur les avis de 2025 et 2026 effectivement identifiés et lus ; les nombres et les limites sont indiqués pour chaque annonce. Sur Abritel, les années concernent parfois le séjour plutôt que la publication. L’absence de défaut signalé dans les avis lus ne prouve pas l’absence de défaut.</p>
+    <p>Le linge apporté est exclu. Les frais obligatoires visibles sont inclus ; les confirmations hôte requises sont identifiées. Aucun compte, paiement, contact propriétaire, réservation ou engagement n’a été réalisé. Les montants peuvent encore évoluer avant réservation.</p>
+  </section>
+</main>
+
+<script id="embedded-comments" type="application/json">{"comments":{"https://www.papvacances.fr/annonce/location-maison-ile-de-re-r207700283":"LOCATION DU DIMANCHE AU DIMANCHE\nTrès bon équipement vélo et deux WC ; confirmer la chambre aux lits séparés.","https://www.ilederelocation.com/accommodation/maison-opaline/":"MAISON QUI A L'AIR AGREABLE\ntaxe de séjour à rajouter\nConfiguration lits et prix adaptés","https://www.abritel.fr/location-vacances/p2299708?chkin=2027-07-10&chkout=2027-07-17&adults=6&currency=EUR":"PB POUR GARER LA DEUXIEME VOITURE \nSEPARE EN 2 MAISONS; WC OK\n\nPrix et emplacement très favorables ; deux confirmations techniques requises.","https://www.airbnb.com/rooms/952762192451895301?adults=6&check_in=2027-07-10&check_out=2027-07-17&currency=EUR":"COMBIEN DE WC? MANQUE DES PHOTOS. PB DE FOURMIS; PARKING?Meilleur prix de la sélection. WC unique pénalisé et disposition exacte des lits à confirmer.","https://www.papvacances.fr/annonce/location-maison-ars-en-re-r207901635":"1 WC\nTrès bon prix ; seul WC et éventuel séjour scindé à confirmer.","https://www.abritel.fr/location-vacances/p1933199a?chkin=2027-07-10&chkout=2027-07-17&adults=6&currency=EUR":"NON. Lits séparés 1 WC. Meilleure correspondance explicite aux lits séparés ; seul pénalité : 1 WC.","https://www.papvacances.fr/annonce/location-maison-saint-clement-des-baleines-r207601430":"A L'EXTREME OUEST DE L'ILE\nPrix très attractif, sanitaires excellents ; une chambre twin manque ou doit être adaptée.","https://www.papvacances.fr/annonce/location-maison-rivedoux-plage-17940-r208005156":"A l'EXTREME OUEST DE L'ILE\nTrès bonne adéquation au budget et aux sanitaires ; confirmer le regroupement des lits.","https://www.airbnb.com/rooms/50801417?adults=6&check_in=2027-07-10&check_out=2027-07-17&currency=EUR":"NON DISPO Deux chambres avec lits simples possibles ; faire confirmer le nombre réel de WC.","https://www.abritel.fr/location-vacances/p2488758?chkin=2027-07-10&chkout=2027-07-17&adults=6&currency=EUR":"NON même maison qie Clos des courants AIRBNB Parking fort ; confirmer chambre twin et second WC.","https://www.airbnb.com/rooms/38528613?adults=6&check_in=2027-07-10&check_out=2027-07-17&currency=EUR":"Excellent profil parking/WC, mais 3 chambre double","https://www.abritel.fr/location-vacances/p6039755a?chkin=2027-07-10&chkout=2027-07-17&adults=6&currency=EUR":"PAS DE PARKING (A 5MN)Sanitaires et budget favorables ; le stationnement est hors du site.","https://www.papvacances.fr/annonce/location-maison-ile-de-re-la-flotte-r207704758":"PARKING A VERIFIER. 2 WC  ; salle de bain à détailler et lits à confirmer.","https://www.ilederelocation.com/accommodation/maison-saline-2/":"VERIFIER PARKING"},"selected":["https://www.papvacances.fr/annonce/location-maison-ile-de-re-r207700283","https://www.ilederelocation.com/accommodation/maison-opaline/","https://www.abritel.fr/location-vacances/p2299708?chkin=2027-07-10&chkout=2027-07-17&adults=6&currency=EUR","https://www.papvacances.fr/annonce/location-maison-ars-en-re-r207901635","https://www.papvacances.fr/annonce/location-maison-saint-clement-des-baleines-r207601430","https://www.papvacances.fr/annonce/location-maison-rivedoux-plage-17940-r208005156","https://www.airbnb.com/rooms/1307350302954556375?adults=6&check_in=2027-07-10&check_out=2027-07-17&currency=EUR","https://www.airbnb.com/rooms/38528613?adults=6&check_in=2027-07-10&check_out=2027-07-17&currency=EUR","https://www.abritel.fr/location-vacances/p6039755a?chkin=2027-07-10&chkout=2027-07-17&adults=6&currency=EUR","https://www.airbnb.com/rooms/952762192451895301?adults=6&check_in=2027-07-10&check_out=2027-07-17&currency=EUR","https://www.papvacances.fr/annonce/location-maison-ile-de-re-la-flotte-r207704758","https://www.ilederelocation.com/accommodation/maison-saline-2/"],"ranks":["https://www.ilederelocation.com/accommodation/maison-opaline/","https://www.papvacances.fr/annonce/location-maison-saint-clement-des-baleines-r207601430","https://www.abritel.fr/location-vacances/p2299708?chkin=2027-07-10&chkout=2027-07-17&adults=6&currency=EUR","https://www.papvacances.fr/annonce/location-maison-rivedoux-plage-17940-r208005156","https://www.ilederelocation.com/accommodation/maison-saline-2/","https://www.airbnb.com/rooms/952762192451895301?adults=6&check_in=2027-07-10&check_out=2027-07-17&currency=EUR","https://www.airbnb.com/rooms/38528613?adults=6&check_in=2027-07-10&check_out=2027-07-17&currency=EUR","https://www.papvacances.fr/annonce/location-maison-ile-de-re-la-flotte-r207704758","https://www.papvacances.fr/annonce/location-maison-ile-de-re-r207700283","https://www.airbnb.com/rooms/1307350302954556375?adults=6&check_in=2027-07-10&check_out=2027-07-17&currency=EUR","https://www.abritel.fr/location-vacances/p6039755a?chkin=2027-07-10&chkout=2027-07-17&adults=6&currency=EUR","https://www.papvacances.fr/annonce/location-maison-ars-en-re-r207901635","https://www.abritel.fr/location-vacances/p1933199a?chkin=2027-07-10&chkout=2027-07-17&adults=6&currency=EUR","https://www.airbnb.com/rooms/50801417?adults=6&check_in=2027-07-10&check_out=2027-07-17&currency=EUR","https://www.abritel.fr/location-vacances/p2488758?chkin=2027-07-10&chkout=2027-07-17&adults=6&currency=EUR"],"exportOnly":true}</script><script>
+const legacyOffers = [
+  {
+    title:"Maison 6 personnes · réf. 094/6221", url:"https://www.papvacances.fr/annonce/location-maison-sainte-marie-de-re-17740-r209406221",
+    source:"PAP Vacances · particulier avec conciergerie", location:"Sainte-Marie-de-Ré", priority:0, kind:"confirm",
+    status:"À confirmer · prix plausible",
+    waters:"6 pers. · 3 chambres · 2 salles d’eau · 3 WC", beds:"2 lits doubles + 2 lits simples ; même chambre non prouvée",
+    price:1645, priceText:"1 445–1 645 € + taxe", night:234.99,
+    priceNote:"Juillet 1 250–1 450 € + ménage 195 € ; taxe et frais de service non chiffrés. Prix/nuit estimé sur 1 645 €.",
+    parking:"Grand garage cité, mais aucun stationnement automobile ni photo prouvante",
+    outside:"Jardin ; terrasse non mentionnée ; garage pour vélos",
+    storage:"Grand garage à vélos",
+    availability:"Tarifs 2027 publiés ; calendrier dynamique non confirmé pour les dates le 28/11/2026",
+    comment:"Meilleure piste financière. Confirmer disponibilité, chambre twin, parking automobile et taxe de séjour.",
+    otherSources:[]
+  },
+  {
+    title:"OPALINE maison spacieuse proche plage", url:"https://www.booking.com/hotel/fr/opaline-maison-spacieuse-proche-plage.fr.html",
+    source:"Booking.com", location:"Sainte-Marie-de-Ré", priority:0, kind:"confirm",
+    status:"À confirmer · prix inconnu",
+    waters:"8 pers. · 3 chambres · 2 salles d’eau · WC non précisés", beds:"6 lits, dont 1 double + 2 simples ; répartition en chambre non prouvée",
+    price:Infinity, priceText:"Non affiché", night:Infinity,
+    priceNote:"Aucun tarif ni total final vérifié ; linge en supplément exclu du calcul",
+    parking:"Parking privé gratuit indiqué ; parking non visible sur les photos",
+    outside:"Terrasse, vue jardin ; location de vélos possible",
+    storage:"Rangement ou garage non mentionné",
+    availability:"Page annoncée avec tarifs 2027, sans preuve de disponibilité ni devis pour la semaine",
+    comment:"Capacité, chambres et parking favorables. Prix, WC, lits séparés et disponibilité restent bloquants.",
+    otherSources:[]
+  },
+  {
+    title:"Maison 103 rue de Saint-Martin", url:"https://www.iledereloc.com/maison-location.php?id=5095",
+    source:"IleDeReLoc", location:"Le Bois-Plage-en-Ré", priority:0, kind:"excluded",
+    status:"Écartée · 2027 et parking inconnus",
+    waters:"6 pers. · 3 chambres · 2 WC", beds:"Chambre avec 2 lits simples explicitement confirmés",
+    price:1900, priceText:"Tarif 2026 : 1 900 € + 70 €", night:281.43,
+    priceNote:"Tarif 2026 du 11 au 18 juillet ; taxe incluse pour 2 adultes. Tarif 2027 absent",
+    parking:"Parking non mentionné ; photo non vérifiée",
+    outside:"Jardin, terrasse en bois, barbecue",
+    storage:"Cabanon indiqué",
+    availability:"Calendrier mis à jour le 19/10/2026 ; tarif 2027 absent",
+    comment:"Seule piste avec chambre twin explicitement claire, mais prix probable et parking bloquants.",
+    otherSources:[]
+  },
+  {
+    title:"La Couarde-sur-Mer, maison pour 6", url:"https://www.booking.com/hotel/fr/la-couarde-sur-mer-maison-pour-6-personnes.fr.html",
+    source:"Booking.com", location:"La Couarde-sur-Mer", priority:0, kind:"excluded",
+    status:"Écartée · 2 chambres",
+    waters:"6 pers. · 2 chambres · 1 salle de bain · WC non précisés", beds:"2 lits doubles",
+    price:Infinity, priceText:"Tarif non vérifié", night:Infinity,
+    priceNote:"Frais éventuels non affichés",
+    parking:"Parking privé gratuit indiqué ; photo à confirmer",
+    outside:"Jardin, terrasse ; vélos non mentionnés",
+    storage:"Rangement ou garage non mentionné",
+    availability:"Disponibilité 2027 à confirmer",
+    comment:"Parking et extérieur intéressants, mais seulement deux chambres.",
+    otherSources:[]
+  },
+  {
+    title:"La Villa Hippocampe avec piscine", url:"https://www.airbnb.fr/rooms/1426118616414287080",
+    source:"Airbnb", location:"Le Bois-Plage-en-Ré", priority:0, kind:"excluded",
+    status:"Écartée · budget",
+    waters:"6 pers. · 3 chambres · 2 salles de bain · WC non précisés", beds:"Configuration des lits à confirmer",
+    price:3300, priceText:"3 300–3 900 €", night:471.43,
+    priceNote:"Fourchette relevée pour juillet ; total détaillé et frais à confirmer",
+    parking:"Parking et capacité fourgon à confirmer",
+    outside:"Piscine, extérieur ; vélos non mentionnés",
+    storage:"Rangement ou garage non mentionné",
+    availability:"Disponibilité 2027 à confirmer",
+    comment:"Plage et configuration de taille adaptées, mais tarif largement au-dessus du plafond.",
+    otherSources:[]
+  },
+  {
+    title:"Maison « Epinette »", url:"https://www.iledereloc.com/maison-location.php?id=4044",
+    source:"IleDeReLoc", location:"La Couarde-sur-Mer", priority:0, kind:"confirm",
+    status:"À confirmer · juillet 2027 inconnu",
+    waters:"6 pers. · 3 chambres · 2 douches · 2 WC", beds:"1 × 160 cm + 4 × 90 cm ; deux chambres à lits jumeaux",
+    price:855, priceText:"803–855 € / sem.", night:122.14,
+    priceNote:"Tarif visible pour une autre période ; ménage annoncé compris. Tarif juillet 2027, taxes et frais à confirmer",
+    parking:"Parking privé indiqué ; photo non vue", outside:"Terrasse, jardin 280 m² ; vélos non précisés",
+    storage:"Placards, garage ou abri non mentionnés",
+    availability:"Annonce ancienne ; aucune disponibilité prouvée pour les dates du 10 au 17 juillet 2027",
+    comment:"Configuration très proche des critères, mais fiche ancienne et tarif de juillet 2027 non consulté.",
+    otherSources:[]
+  },
+  {
+    title:"Maison au cœur de Saint-Martin, extérieur et garage", url:"https://www.iledereloc.com/maison-location.php?id=6142",
+    source:"IleDeReLoc", location:"Saint-Martin-de-Ré", priority:0, kind:"confirm",
+    status:"À confirmer · budget incertain",
+    waters:"6 pers. · 3 chambres · 1 douche · 1 bain · 2 WC", beds:"1 × 160 cm, 2 × 90 cm et 2 × 80 cm transformables",
+    price:2200, priceText:"1 000–2 200 € / sem.", night:314.29,
+    priceNote:"Fourchette générale ; tarif du 10 au 17 juillet 2027, ménage et taxes non vus",
+    parking:"Garage coché ; place automobile et dimensions à confirmer", outside:"Cour ; vélos non précisés",
+    storage:"Garage indiqué",
+    availability:"Fiche mise à jour le 03/11/2026 ; disponibilité de la semaine non prouvée",
+    comment:"Profil spatial et sanitarié favorable. Le haut de la fourchette excède le budget.",
+    otherSources:[]
+  },
+  {
+    title:"Maison de famille", url:"https://www.iledereloc.com/maison-location.php?id=8322",
+    source:"IleDeReLoc", location:"Saint-Martin-de-Ré", priority:0, kind:"confirm",
+    status:"À confirmer · parking inconnu",
+    waters:"6 pers. · 3 chambres · 2 douches · 1 bain · 2 WC", beds:"1 × 160 cm, 2 × 90 cm rapprochables, 2 × 80 cm",
+    price:1498, priceText:"1 099–1 498 € / sem.", night:214,
+    priceNote:"Fourchette générale ; frais de ménage, taxes et services non vus",
+    parking:"Non mentionné", outside:"Cour ; jardin, terrasse et vélos non précisés",
+    storage:"Rangement ou garage non mentionné",
+    availability:"Fiche mise à jour le 11/09/2026 ; disponibilité 2027 non prouvée",
+    comment:"Prix potentiellement compatible. Demander le parking et confirmer deux lits simples séparés dans une chambre.",
+    otherSources:[]
+  },
+  {
+    title:"Le Clos Dechezeaux 3*", url:"https://www.abritel.fr/location-vacances/p1760066",
+    source:"Abritel", location:"Saint-Martin-de-Ré", priority:0, kind:"confirm",
+    status:"À confirmer · données incomplètes",
+    waters:"6 pers. · 3 chambres · 2 salles de bain · WC non vus", beds:"Configuration des lits simples à confirmer",
+    price:Infinity, priceText:"Non affiché", night:Infinity,
+    priceNote:"Lits faits, serviettes et taxe de séjour annoncés compris ; total hebdomadaire non vu",
+    parking:"Garage privé annoncé ; photo non vue", outside:"Jardin clos, terrasse bois ; vélos non précisés",
+    storage:"Garage privé indiqué",
+    availability:"Disponibilité 2027 à confirmer",
+    comment:"Bonne base équipements ; WC, lits séparés, prix et dates restent à établir.",
+    otherSources:[]
+  },
+  {
+    title:"Maison de plain-pied avec grand jardin clos", url:"https://www.abritel.fr/location-vacances/p6135703a",
+    source:"Abritel", location:"La Couarde-sur-Mer", priority:0, kind:"confirm",
+    status:"À confirmer · fiche insuffisante",
+    waters:"6 pers. · chambres, salles d’eau et WC non vus", beds:"Configuration des lits non vue",
+    price:Infinity, priceText:"Non affiché", night:Infinity,
+    priceNote:"Frais éventuels non affichés",
+    parking:"Parking annoncé ; caractère privé et dimensions à confirmer", outside:"Grand jardin clos ; terrasse et vélos non vus",
+    storage:"Rangement ou garage non mentionné",
+    availability:"Disponibilité 2027 à confirmer",
+    comment:"Localisation et capacité intéressantes, mais données essentielles absentes de l’extrait consulté.",
+    otherSources:[]
+  },
+  {
+    title:"Maison de plain-pied, proximité centre", url:"https://www.iledereloc.com/maison-location.php?id=9476",
+    source:"IleDeReLoc", location:"Le Bois-Plage-en-Ré", priority:0, kind:"excluded",
+    status:"Écartée · 1 WC",
+    waters:"6 pers. · 3 chambres · 1 douche · 1 WC", beds:"3 lits de 160 ou sommiers séparés ; chambre twin non garantie",
+    price:1590, priceText:"1 590 € / sem.", night:227.14,
+    priceNote:"Tarif vu pour une semaine de début juillet ; ménage, taxes et frais non inclus ou non vus",
+    parking:"Non mentionné", outside:"Terrasse, patio ; pistes cyclables à proximité",
+    storage:"Rangement ou garage non mentionné",
+    availability:"Disponibilité 2027 à confirmer",
+    comment:"Prix indicatif proche du plafond, mais un seul WC et pas de parking garanti.",
+    otherSources:[]
+  },
+  {
+    title:"Maison T4 avec jardin clos", url:"https://www.abritel.fr/location-vacances/p6338662a",
+    source:"Abritel", location:"Saint-Martin-de-Ré", priority:0, kind:"excluded",
+    status:"Écartée · 1 WC",
+    waters:"6 pers. · 3 chambres · 1 salle de bain · 1 WC", beds:"Une chambre avec 2 lits simples jumeaux",
+    price:Infinity, priceText:"Non affiché", night:Infinity,
+    priceNote:"Frais éventuels non affichés",
+    parking:"Parking sur place indiqué ; garantie à confirmer", outside:"Jardin clos ; terrasse et vélos non vus",
+    storage:"Rangement ou garage non mentionné",
+    availability:"Disponibilité 2027 à confirmer",
+    comment:"Bonne configuration de lits, mais un seul WC bloque la sélection.",
+    otherSources:[]
+  },
+  {
+    title:"Maison individuelle avec abri à vélos", url:"https://www.iledereloc.com/maison-location.php?id=1766",
+    source:"IleDeReLoc", location:"Sainte-Marie-de-Ré", priority:0, kind:"excluded",
+    status:"Écartée · WC et lits",
+    waters:"3 chambres · 1 douche · 1 WC", beds:"Un seul lit double listé ; lits simples absents",
+    price:850, priceText:"500–850 € / sem.", night:121.43,
+    priceNote:"Tarif général ; frais et période exacte non vus",
+    parking:"Non mentionné", outside:"Cour avec abri à vélos",
+    storage:"Abri à vélos",
+    availability:"Disponibilité 2027 à confirmer",
+    comment:"Abri utile et prix bas, mais nombre de WC et couchages non conformes.",
+    otherSources:[]
+  },
+  {
+    title:"Jolie maison au cœur de Sainte-Marie", url:"https://www.iledereloc.com/maison-location.php?id=8186",
+    source:"IleDeReLoc", location:"Sainte-Marie-de-Ré", priority:0, kind:"excluded",
+    status:"Écartée · 2e WC non prouvé",
+    waters:"3 chambres · 1 salle d’eau · nombre de WC non vu", beds:"Troisième chambre avec 2 lits gigognes de 90 cm",
+    price:835, priceText:"À partir de 835 € / sem.", night:119.29,
+    priceNote:"Ménage et linge annoncés obligatoires ; linge non inclus dans le calcul cible",
+    parking:"Parking privé indiqué ; photo non vue", outside:"Plain-pied ; extérieur non détaillé",
+    storage:"Rangement ou garage non mentionné",
+    availability:"Disponibilité 2027 à confirmer",
+    comment:"Peut être revisitée si un second WC est formellement confirmé par l’agence.",
+    otherSources:[]
+  },
+  {
+    title:"Résidence près de la plage", url:"https://www.iledereloc.com/maison-location.php?id=5672",
+    source:"IleDeReLoc", location:"La Couarde-sur-Mer", priority:0, kind:"excluded",
+    status:"Écartée · 1 WC et budget",
+    waters:"3 chambres · 1 douche · 1 bain · 1 WC", beds:"3 lits doubles et 4 simples annoncés ; configuration incohérente à vérifier",
+    price:1920, priceText:"1 080–1 920 € / sem.", night:274.29,
+    priceNote:"Tarif exact de juillet, ménage, taxes et frais non vus",
+    parking:"Parking privatif sécurisé indiqué", outside:"Piscine de résidence ; extérieur à 50 m de la plage",
+    storage:"Rangement ou garage non mentionné",
+    availability:"Disponibilité 2027 à confirmer",
+    comment:"Le haut de saison dépasse vraisemblablement le budget, en plus du seul WC.",
+    otherSources:[]
+  },
+  {
+    title:"Maison proche plages et centre", url:"https://www.iledereloc.com/maison-location.php?id=5422",
+    source:"IleDeReLoc", location:"Le Bois-Plage-en-Ré", priority:0, kind:"excluded",
+    status:"Écartée · 1 WC et parking",
+    waters:"3 chambres · 1 salle de bain · 1 WC séparé", beds:"Deux chambres avec 2 lits de 80 cm rapprochables",
+    price:1650, priceText:"1 650 € / sem.", night:235.71,
+    priceNote:"Tarif 2027 du 10 juillet au 28 août ; ménage, taxes et frais non vus",
+    parking:"Non garanti ; cour d’entrée", outside:"Préau à vélos ; extérieur non détaillé",
+    storage:"Préau vélos",
+    availability:"Tarif couvrant la période publié ; calendrier précis non prouvé",
+    comment:"Seule nouvelle piste avec un tarif 2027 couvrant les dates, mais deux critères bloquants.",
+    otherSources:[]
+  },
+  {
+    title:"Belle maison avec piscine chauffée", url:"https://www.iledereloc.com/maison-location.php?id=930",
+    source:"IleDeReLoc", location:"Le Bois-Plage-en-Ré", priority:0, kind:"excluded",
+    status:"Écartée · budget",
+    waters:"3 chambres · 2 WC", beds:"2 lits doubles + 2 lits simples ; répartition non confirmée",
+    price:2620, priceText:"2 620 € / sem.", night:374.29,
+    priceNote:"Tarif publié du 26/06 au 27/08/2027 ; frais éventuels non affichés",
+    parking:"Parking privé indiqué ; photo non vue", outside:"Piscine chauffée, jardin ; vélos non mentionnés",
+    storage:"Garage indiqué",
+    availability:"Tarif 2027 compatible avec la période ; disponibilité précise à confirmer",
+    comment:"Très bon potentiel pratique, mais plus de 800 € au-dessus du plafond.",
+    otherSources:[]
+  },
+  {
+    title:"Maison avec jardin clos et piscine privée", url:"https://www.iledereloc.com/maison-location.php?id=6934",
+    source:"IleDeReLoc", location:"La Couarde-sur-Mer", priority:0, kind:"excluded",
+    status:"Écartée · 1 WC",
+    waters:"6 pers. · 3 chambres · 2 douches · 1 WC", beds:"1 × 160 cm + 4 lits simples, dont 2 rapprochables",
+    price:1500, priceText:"1 500 € / sem. + frais", night:214.29,
+    priceNote:"Haute saison 3–31/07/2027 ; ménage/taxe non vus. Linge exclu comme demandé",
+    parking:"Deux places privées", outside:"Jardin clos 501 m², terrasse, barbecue ; vélos non vus",
+    storage:"Buanderie ; abri ou garage non indiqué",
+    availability:"Tarif 2027 publié pour la période ; calendrier précis à confirmer",
+    comment:"Prix affiché proche, mais un seul WC. Vérifier aussi le total avec taxe.",
+    otherSources:[]
+  },
+  {
+    title:"Charmante maison de pays", url:"https://www.abritel.fr/location-vacances/p1956052",
+    source:"Abritel", location:"La Couarde-sur-Mer", priority:0, kind:"excluded",
+    status:"Écartée · parking non garanti",
+    waters:"6 pers. · 3 chambres · 2 salles de bain · 2 WC probables", beds:"Configuration des lits simples à confirmer",
+    price:Infinity, priceText:"Non affiché", night:Infinity,
+    priceNote:"Ménage annoncé et linge obligatoire ; linge exclu du calcul",
+    parking:"Parking public à 100 m, donc non garanti", outside:"Cour sud 50 m² ; vélos non vus",
+    storage:"Rangement ou garage non mentionné",
+    availability:"Disponibilité 2027 à confirmer",
+    comment:"Approche intéressante côté sanitaires, mais le stationnement ne répond pas au critère.",
+    otherSources:[]
+  },
+  {
+    title:"La Rémoise, villa avec piscine", url:"https://www.iledereloc.com/maison-location.php?id=6907",
+    source:"IleDeReLoc", location:"Sainte-Marie-de-Ré", priority:0, kind:"excluded",
+    status:"Écartée · lits et budget",
+    waters:"3 chambres · 2 douches · 2 WC", beds:"Chambres annoncées avec lits doubles de 160 ; aucun lit simple vu",
+    price:4330, priceText:"1 260–4 330 € / sem.", night:618.57,
+    priceNote:"Fourchette générale ; haut de saison probablement hors plafond, frais non vus",
+    parking:"Non précisé", outside:"Piscine privée chauffée ; vélos non vus",
+    storage:"Rangement ou garage non mentionné",
+    availability:"Disponibilité 2027 à confirmer",
+    comment:"Budget probable et absence de lits simples bloquants.",
+    otherSources:[]
+  },
+  {
+    title:"Maison avec grand jardin proximité forêt et plage",
+    url:"https://www.abritel.fr/location-vacances/p6052456a?chkin=2027-07-10&chkout=2027-07-17&adults=6&currency=EUR",
+    source:"Abritel", location:"La Couarde-sur-Mer", priority:0, kind:"excluded",
+    state:"disponible", status:"Disponible · 1 874 €, chambre twin en option",
+    waters:"7 pers. · 3 chambres · 2 salles de bain · 2 WC",
+    beds:"1 grand lit + bébé ; 1 grand lit ; 1 double + 1 lit 1 place. Cabane indépendante avec 2 simples, en supplément sur demande",
+    price:1874, priceText:"1 874 € tout compris", night:268,
+    priceNote:"Prix actuel pour 7 nuits, taxes et frais compris ; prix barré 2 235 €, offre cumulée -361 €. Cabane et lits simples sur demande, supplément non chiffré",
+    parking:"Parking sur place ; possibilité de garer dans le jardin, caractère privé non explicitement garanti",
+    outside:"Grand jardin clos, terrasse/patio, barbecue, forêt et plage proches ; vélos non mentionnés",
+    storage:"Aucune photo de garage, abri vélo ou rangement clairement identifiable",
+    availability:"Abritel, 28/11/2026 : dates 10–17/07/2027 et 6 personnes saisies ; « Vos dates sont disponibles » et demande de réservation affichée",
+    comment:"Très proche des critères : disponible, 2 WC et parking sur place. Bloquée par 74 € au-dessus du plafond et par la chambre twin extérieure, optionnelle et payante. Aucun engagement effectué.",
+    otherSources:[]
+  }
+];
+
+const offers = [
+  {
+    title:"Family-friendly house on Ré", url:"https://www.airbnb.com/rooms/952762192451895301?adults=6&check_in=2027-07-10&check_out=2027-07-17&currency=EUR",
+    source:"Airbnb", location:"Le Bois-Plage-en-Ré", priority:0, kind:"eligible", state:"disponible",
+    status:"Éligible · 1 WC à confirmer", waters:"6 pers. · 3 chambres · 1 salle d’eau · 1 WC probable",
+    beds:"Queen, double, lit simple et superposés ; 6 couchages, confirmation de la chambre twin requise",
+    price:930.05, priceText:"930,05 € tout compris", night:132.86,
+    priceNote:"976 € − 91 € de remise + 45,05 € de taxes ; aucun service/ménage séparé affiché",
+    parking:"Parking gratuit sur terrain annoncé ; photo dédiée non identifiée", streetView:"Non vérifiable : adresse masquée, maison non localisée. Confiance indéterminable.", outside:"Jardin clos, pergola, terrasse, barbecue ; vélos dans le jardin",
+    storage:"Rangement vélos dans jardin ; abri/garage non mentionné",
+    reviews:{rating:"4,68/5 · 41 avis au total", summary:"Avis lus : 16 en 2025 et 17 en 2026. Qualités : proximité plage, marché et commerces, jardin clos, terrasse ombragée, équipement et hôte souvent réactive. Défauts récurrents : fourmis dans la maison et le jardin ; un client juge la réponse insuffisante. Autres réserves : cuisine et salle de bain vieillissantes, jardin différent des photos et vaisselle dont la propreté est mise en doute."},
+    availability:"Airbnb, 28/11/2026 : dates et 6 voyageurs saisis ; disponible jusqu’à l’étape « Réserver »",
+    comment:"Meilleur prix de la sélection. WC unique pénalisé et disposition exacte des lits à confirmer.", otherSources:[]
+  },
+  {
+    title:"Rose Trémières", url:"https://www.papvacances.fr/annonce/location-maison-rivedoux-plage-17940-r208005156",
+    source:"PAP Vacances", location:"Rivedoux-Plage", priority:3, kind:"eligible", state:"disponible",
+    status:"Éligible · lits séparés explicites", waters:"6 pers. · 3 chambres · 2 salles de bain · 2 WC",
+    beds:"2 lits doubles + 2 lits simples explicitement décrits ; vérifier qu’ils sont dans une même chambre",
+    price:1433, priceText:"1 433 €", night:204.71,
+    priceNote:"1 300 € + ménage obligatoire 70 € + taxe de séjour 63 €",
+    parking:"Parking privé annoncé", streetView:"Non vérifiable : adresse possible au 121 rue du Comte-d’Hastrel, mais correspondance non prouvée. Des voitures sont visibles dans la rue, sans place attribuable au bien. Vue d’août 2025, étiquetée n° 111. Confiance indéterminable.", streetViewUrl:"https://www.google.com/maps/@46.1591217,-1.2764045,5a,75y,140.49h,90t/data=!3m7!1e1!3m5!1sfd_i35aACqBQ8Iyw1lheGw!2e0!7i16384!8i8192", outside:"Cour, jardin, terrasse ; vélos non mentionnés",
+    storage:"Garage ou abri non précisé",
+    reviews:{rating:"Note non affichée", summary:"Aucune appréciation publiée visible sur la fiche PAP ; aucun avis client à résumer."},
+    availability:"PAP, 28/11/2026 : période 10–17/07/2027 affichée disponible",
+    comment:"Très bonne adéquation au budget et aux sanitaires ; confirmer le regroupement des lits.", otherSources:[]
+  },
+  {
+    title:"Maison pêcheur Le Bois-Plage", url:"https://www.papvacances.fr/annonce/location-maison-ile-de-re-r207700283",
+    source:"PAP Vacances", location:"Le Bois-Plage-en-Ré", priority:0, kind:"eligible", state:"disponible",
+    status:"Éligible · 6 vélos inclus", waters:"6 pers. · 3 chambres · 1 salle de bain · 2 WC",
+    beds:"2 lits doubles + 2 lits simples ; regroupement à confirmer",
+    price:1540, priceText:"1 540 € tout compris", night:220,
+    priceNote:"Tarif PAP tout compris ; ménage et 6 vélos inclus",
+    parking:"Garage indiqué ; capacité automobile à confirmer", streetView:"Non vérifiable : adresse non publiée, maison non localisée. Confiance indéterminable.", outside:"Terrasse 40 m² ; 6 vélos inclus",
+    storage:"Garage/rangement vélos",
+    reviews:{rating:"Note non affichée", summary:"Aucune appréciation publiée visible sur la fiche PAP ; aucun avis client à résumer."},
+    availability:"PAP, 28/11/2026 : plages datées couvrant du 10 au 17/07/2027",
+    comment:"Très bon équipement vélo et deux WC ; confirmer la chambre aux lits séparés.", otherSources:[]
+  },
+  {
+    title:"Maison Clos des Courans", url:"https://www.airbnb.com/rooms/1307350302954556375?adults=6&check_in=2027-07-10&check_out=2027-07-17&currency=EUR",
+    source:"Airbnb", location:"La Flotte-en-Ré", priority:2, kind:"eligible", state:"disponible",
+    status:"Éligible · 1 WC", waters:"6 pers. · 3 chambres · 1 salle d’eau + WC séparé",
+    beds:"1 double, 2 lits simples et 1 double ; chambre twin à confirmer",
+    price:1553.15, priceText:"1 553,15 € tout compris", night:221.88,
+    priceNote:"1 480 € + 73,15 € de taxes ; frais séparés absents",
+    parking:"3 places privées annoncées", streetView:"Non vérifiable : adresse masquée, emplacement non localisé. Confiance indéterminable.", outside:"Jardin clos, terrasse, barbecue",
+    storage:"Garage absent ; vélos non annoncés",
+    reviews:{rating:"5/5 · 9 avis au total", summary:"Avis lus : 4 en 2025 et 5 en 2026. Qualités : logement spacieux, fonctionnel et équipé, jardin et terrasse au calme, literie, proximité du centre, du port et des commerces, accueil réactif. Aucun défaut concret mentionné dans les avis lus."},
+    availability:"Airbnb, 28/11/2026 : semaine disponible et étape « Réserver » atteinte",
+    comment:"Très bon stationnement ; un seul WC constitue la pénalité principale.", otherSources:[]
+  },
+  {
+    title:"House 3 bedrooms 10 people", url:"https://www.airbnb.com/rooms/50801417?adults=6&check_in=2027-07-10&check_out=2027-07-17&currency=EUR",
+    source:"Airbnb", location:"La Flotte-en-Ré", priority:2, kind:"eligible", state:"disponible",
+    status:"Éligible · WC à préciser", waters:"10 pers. · 3 chambres · 2 salles d’eau · nombre de WC non explicite",
+    beds:"1 double + 4 lits simples répartis en deux chambres",
+    price:1486.23, priceText:"1 486,23 € tout compris", night:212.32,
+    priceNote:"1 415 € + 71,23 € de taxes",
+    parking:"Garage / place privée pour 1 voiture annoncé", streetView:"Non vérifiable : adresse masquée, maison et garage non localisés. Confiance indéterminable.", outside:"Jardin clôturé, terrasse, barbecue, piscine partagée",
+    storage:"Garage",
+    reviews:{rating:"4,75/5 · 12 avis au total", summary:"Avis lus : aucun en 2025, 2 en 2026. Qualités : emplacement, équipement, résidence avec piscine et terrain de pétanque, séjour familial. Réserve : cuisine jugée trop petite pour dix, sans plan de travail ni four."},
+    availability:"Airbnb, 28/11/2026 : disponible pour les dates et 6 voyageurs",
+    comment:"Deux chambres avec lits simples possibles ; faire confirmer le nombre réel de WC.", otherSources:[]
+  },
+  {
+    title:"Maison Île de Ré", url:"https://www.airbnb.com/rooms/38528613?adults=6&check_in=2027-07-10&check_out=2027-07-17&currency=EUR",
+    source:"Airbnb", location:"Loix", priority:4, kind:"confirm", state:"disponible",
+    status:"Quasi · lits séparés à organiser", waters:"6 pers. · 3 chambres · 2 salles d’eau · 2 WC",
+    beds:"3 lits doubles 140 ; aucune chambre twin actuellement annoncée",
+    price:1679.30, priceText:"1 679,30 € tout compris", night:239.90,
+    priceNote:"1 610 € + 69,30 € de taxes",
+    parking:"2 voitures dans une cour clôturée annoncées", streetView:"Non vérifiable : adresse masquée, cour non localisée. Confiance indéterminable.", outside:"Grands jardins, 2 terrasses, vélos garables",
+    storage:"Garage exclu du logement ; cour sécurisée",
+    reviews:{rating:"4,85/5 · 41 avis au total", summary:"Avis lus : 3 en 2025 et 4 en 2026. Qualités : jardin, terrasse, calme, propreté, maison fonctionnelle, accueil et localisation. Réserves d’une cliente : lit grinçant, linge et consommables à prévoir, informations peu claires concernant le lave-vaisselle."},
+    availability:"Airbnb, 28/11/2026 : disponible pour les dates saisies",
+    comment:"Excellent profil parking/WC, mais la chambre twin doit être confirmée avec l’hôte.", otherSources:[]
+  },
+  {
+    title:"Villa Les Portes", url:"https://www.abritel.fr/location-vacances/p1933199a?chkin=2027-07-10&chkout=2027-07-17&adults=6&currency=EUR",
+    source:"Abritel", location:"Les Portes-en-Ré", priority:5, kind:"eligible", state:"disponible",
+    status:"Éligible · 1 WC", waters:"6 pers. · 3 chambres · 1 salle de bain · 1 WC",
+    beds:"1 lit 140 + deux chambres comportant 2 lits 90 séparés",
+    price:1379, priceText:"1 379 € tout compris", night:197,
+    priceNote:"Abritel : taxes et frais compris ; linge non fourni",
+    parking:"Parking sur place et garage annoncés ; photo de place fermée signalée", streetView:"Non vérifiable : rue non indiquée, maison non localisée. Confiance indéterminable.", outside:"Jardin clos 200 m², terrasse ; vélos louables",
+    storage:"Garage",
+    reviews:{rating:"9,6/10 · 54 avis au total", summary:"Séjours 2025 : 5 évaluations ; 2026 : 8, dont 5 notes sans texte au total. Qualités : maison spacieuse et bien équipée, jardin, calme, commerces et stationnement. Réserve : remplacer le rideau de douche par une paroi vitrée. Liste parcourue jusqu’aux séjours de 2024 ; Abritel affiche surtout les dates de séjour, pas les dates de publication."},
+    availability:"Abritel, 28/11/2026 : « Vos dates sont disponibles » pour 6 personnes",
+    comment:"Meilleure correspondance explicite aux lits séparés ; seul pénalité : 1 WC.", otherSources:[]
+  },
+  {
+    title:"Superbe jardin intra-muros", url:"https://www.abritel.fr/location-vacances/p2299708?chkin=2027-07-10&chkout=2027-07-17&adults=6&currency=EUR",
+    source:"Abritel", location:"Saint-Martin-de-Ré", priority:0, kind:"confirm", state:"disponible",
+    status:"Quasi · lits et sanitaires à confirmer", waters:"8 pers. · 3 chambres · SDB/WC non restitués dans l’extrait",
+    beds:"5 lits ; chambre aux lits séparés à confirmer avec l’hôte",
+    price:1335, priceText:"1 335 € tout compris", night:190.71,
+    priceNote:"Taxes et frais compris sur l’affichage Abritel",
+    parking:"Garage pour 1 voiture annoncé", streetView:"Non vérifiable : adresse indiquée par une fiche liée, 3 rue du Rempart. La vue d’août 2025 montre des portes fermées, sans place intérieure visible ni attribution certaine des portes. Confiance indéterminable.", streetViewUrl:"https://www.google.com/maps/@46.1997147,-1.3671564,16a,75y,40.29h,90t/data=!3m7!1e1!3m5!1sD77zRBvwGft8bWvA5EDFAQ!2e0!7i16384!8i8192", outside:"Jardin entièrement clos, 2 vérandas",
+    storage:"Garage",
+    reviews:{rating:"9,2/10 · 11 avis au total", summary:"Séjours 2025 : 4 évaluations ; 2026 : 2, dont une note sans texte et un commentaire réduit à « No ». Qualités : jardin sans vis-à-vis, calme, proximité du port, cuisine équipée et accueil. Réserve : une cliente trouve la maison un peu vieillotte. Les 11 avis ont été chargés ; les dates indiquées sont celles des séjours, pas nécessairement des publications."},
+    availability:"Abritel, 28/11/2026 : « Vos dates sont disponibles »",
+    comment:"Prix et emplacement très favorables ; deux confirmations techniques requises.", otherSources:[]
+  },
+  {
+    title:"Maison La Flotte 90 m²", url:"https://www.abritel.fr/location-vacances/p2488758?chkin=2027-07-10&chkout=2027-07-17&adults=6&currency=EUR",
+    source:"Abritel", location:"La Flotte-en-Ré", priority:2, kind:"eligible", state:"disponible",
+    status:"Éligible · chambre twin à confirmer", waters:"6 pers. · 3 chambres · 1 salle de bain · WC non précisés",
+    beds:"4 lits dont 2 lits une place ; même chambre à confirmer",
+    price:1659, priceText:"1 659 € tout compris", night:237,
+    priceNote:"Taxes et frais compris sur Abritel",
+    parking:"3 places privatives annoncées", streetView:"Non vérifiable : adresse non publiée, emplacement non localisé. Confiance indéterminable.", outside:"Jardin ; location de vélos possible",
+    storage:"Abri/garage non précisé",
+    reviews:{rating:"8/10 · 2 avis au total", summary:"2 avis publiés en 2025, aucun en 2026 ; tous lus. Qualités : maison et jardin appréciés, concierge serviable. Réserve : un client estime que l’arrivée aurait pu être mieux préparée et les informations du concierge transmises."},
+    availability:"Abritel, 28/11/2026 : « Vos dates sont disponibles »",
+    comment:"Parking fort ; confirmer chambre twin et second WC.", otherSources:[]
+  },
+  {
+    title:"Maison famille Ars-en-Ré", url:"https://www.abritel.fr/location-vacances/p6039755a?chkin=2027-07-10&chkout=2027-07-17&adults=6&currency=EUR",
+    source:"Abritel", location:"Ars-en-Ré", priority:5, kind:"confirm", state:"disponible",
+    status:"Quasi · parking à 5 min", waters:"6 pers. · 3 chambres · 1 salle de bain · 2 WC",
+    beds:"2 doubles + 2 simples ; regroupement à confirmer",
+    price:1726, priceText:"1 726 € tout compris", night:246.57,
+    priceNote:"Taxes et frais compris",
+    parking:"Parking gratuit à 5 min et dépose devant la venelle selon la description ; mention « parking sur place » contradictoire à confirmer", streetView:"Non vérifiable : venelle non identifiée, place non localisée. Confiance indéterminable.", outside:"Cour fermée ; rangement vélos à l’abri",
+    storage:"Rangement vélos abrité",
+    reviews:{rating:"9,8/10 · 28 avis au total", summary:"Aucun avis de 2025 ou 2026 identifié : le séjour le plus récent affiché date de juillet 2023. Les 28 avis ont été chargés, mais certains n’affichent pas leur date de publication ; leur année ne peut pas être vérifiée individuellement. Pas de synthèse récente possible."},
+    availability:"Abritel, 28/11/2026 : « Vos dates sont disponibles »",
+    comment:"Sanitaires et budget favorables ; le stationnement est hors du site.", otherSources:[]
+  },
+  {
+    title:"Maison Opaline", url:"https://www.ilederelocation.com/accommodation/maison-opaline/",
+    source:"Île de Ré Location", location:"Sainte-Marie-de-Ré", priority:0, kind:"eligible", state:"disponible",
+    status:"Éligible · taxe en sus", waters:"3 chambres · 2 WC · salle d’eau",
+    beds:"1 × 160, 1 × 120 + 2 × 90, 2 × 90",
+    price:1624, priceText:"1 624 € + taxe", night:232,
+    priceNote:"Ménage inclus ; taxe de séjour en sus ; linge apporté autorisé",
+    parking:"Deux places sur place annoncées", streetView:"Non vérifiable : 1 rue des Ajoncs est une piste non confirmée pour ce bien. Des voitures sont visibles dans une allée, mais la vue de février 2023 est étiquetée n° 2 et ne permet pas de les attribuer à la maison. Confiance indéterminable.", streetViewUrl:"https://www.google.com/maps/@46.1562449,-1.3378842,11a,75y,82.64h,90t/data=!3m7!1e1!3m5!1sEb38d6f7FBfAis1aZUccrQ!2e0!7i16384!8i8192", outside:"Jardin clos, terrasse",
+    storage:"Cellier ; stockage vélo non indiqué",
+    reviews:{rating:"Note indisponible", summary:"Aucune rubrique publique d’avis repérée sur la fiche de l’agence ; commentaires clients non consultables."},
+    availability:"Moteur local, 28/11/2026 : 7 nuits du 10/07 au 17/07/2027",
+    comment:"Configuration lits et prix adaptés ; vérifier le montant final avec taxe.", otherSources:[]
+  },
+  {
+    title:"Maison Saline", url:"https://www.ilederelocation.com/accommodation/maison-saline-2/",
+    source:"Île de Ré Location", location:"La Flotte-en-Ré", priority:2, kind:"eligible", state:"disponible",
+    status:"Éligible · taxe en sus", waters:"3 chambres · 2 WC · salles d’eau à confirmer",
+    beds:"4 lits simples séparables + 1 lit double",
+    price:1791, priceText:"1 791 € + taxe", night:255.86,
+    priceNote:"Ménage inclus ; linge optionnel, non compté ; taxe de séjour en sus",
+    parking:"Parking privatif clos annoncé", streetView:"Non vérifiable : 1 rue du Parc est une piste non confirmée pour ce bien. La vue de septembre 2025 montre une façade, mais pas la cour annoncée. Confiance indéterminable.", streetViewUrl:"https://www.google.com/maps/@46.1856457,-1.3258562,7a,75y,62.33h,90t/data=!3m7!1e1!3m5!1sgt0kz2JftIhVKZijovU8bQ!2e0!7i16384!8i8192", outside:"Grande terrasse",
+    storage:"Local vélo sécurisé",
+    reviews:{rating:"Note indisponible", summary:"Aucune rubrique publique d’avis repérée sur la fiche de l’agence ; commentaires clients non consultables."},
+    availability:"Moteur local, 28/11/2026 : 7 nuits du 10/07 au 17/07/2027",
+    comment:"Marge limitée pour taxe ; local vélo et lits simples répondent aux préférences.", otherSources:[]
+  },
+  {
+    title:"Maison Saint-Clément 207601430", url:"https://www.papvacances.fr/annonce/location-maison-saint-clement-des-baleines-r207601430",
+    source:"PAP Vacances", location:"Saint-Clément-des-Baleines", priority:5, kind:"confirm", state:"disponible",
+    status:"Quasi · chambre twin absente", waters:"6 pers. · 3 chambres · 3 salles de bain · 3 WC",
+    beds:"3 lits doubles + 1 lit simple ; aucun regroupement de lits séparés visible",
+    price:800, priceText:"800 € + frais éventuels", night:114.29,
+    priceNote:"Prix du séjour ; caution 300 € ; autres frais non chiffrés",
+    parking:"Garage annoncé ; capacité automobile à confirmer", streetView:"Non vérifiable : adresse non publiée, garage non localisé. Confiance indéterminable.", outside:"Jardin clos, terrasse",
+    storage:"Garage",
+    reviews:{rating:"5/5 · 4 appréciations au total", summary:"Avis lus : aucun en 2025, 4 en 2026. Qualités : maison propre, confortable, bien équipée et calme, proche du village, du marché et de la plage ; accueil sympathique. Aucun défaut concret mentionné dans ces avis."},
+    availability:"PAP, 28/11/2026 : disponibilité 9–17/07, couvrant toute la période",
+    comment:"Prix très attractif, sanitaires excellents ; une chambre twin manque ou doit être adaptée.", otherSources:[]
+  },
+  {
+    title:"Maison Ars 207901635", url:"https://www.papvacances.fr/annonce/location-maison-ars-en-re-r207901635",
+    source:"PAP Vacances", location:"Ars-en-Ré", priority:5, kind:"eligible", state:"disponible",
+    status:"Éligible · 1 WC", waters:"6 pers. · 3 chambres · 1 salle de bain · 1 WC",
+    beds:"2 lits doubles + 2 lits simples ; regroupement à confirmer",
+    price:1250.96, priceText:"1 250,96 €", night:178.71,
+    priceNote:"PAP 1 114 € + ménage 100 € + taxe 36,96 €",
+    parking:"Garage ou parking annoncé, sans précision", streetView:"Non vérifiable : adresse non publiée, emplacement non localisé. Confiance indéterminable.", outside:"Jardin, 2 terrasses",
+    storage:"Garage ou parking ; rangement à confirmer",
+    reviews:{rating:"Note non affichée", summary:"Aucune appréciation publiée visible sur la fiche PAP ; aucun avis client à résumer."},
+    availability:"PAP, 28/11/2026 : deux tranches 5–12 et 12–19 juillet couvrent la semaine",
+    comment:"Très bon prix ; seul WC et éventuel séjour scindé à confirmer.", otherSources:[]
+  },
+  {
+    title:"Fleur de Sel", url:"https://www.papvacances.fr/annonce/location-maison-ile-de-re-la-flotte-r207704758",
+    source:"PAP Vacances", location:"La Flotte-en-Ré", priority:2, kind:"eligible", state:"disponible",
+    status:"Éligible · SDB à préciser", waters:"6 pers. · 3 chambres · 2 WC · salle de bain non précisée",
+    beds:"2 lits doubles + 2 lits simples ; regroupement à confirmer",
+    price:1733, priceText:"1 733 €", night:247.57,
+    priceNote:"1 600 € + ménage 70 € + taxe 63 €",
+    parking:"Stationnement privé extérieur à proximité immédiate annoncé ; garage inaccessible aux voitures", streetView:"Non vérifiable : adresse non publiée, emplacement non localisé. Confiance indéterminable.", outside:"Jardin/cour privée, terrasse",
+    storage:"Garage, inaccessible aux voitures",
+    reviews:{rating:"Note non affichée", summary:"Aucune appréciation publiée visible sur la fiche PAP ; aucun avis client à résumer."},
+    availability:"PAP, 28/11/2026 : période 10–17/07 affichée",
+    comment:"Bon prix, 2 WC et garage ; salle de bain à détailler et lits à confirmer.", otherSources:[]
+  }
+];
+
+const browserVerification = {
+  "https://www.papvacances.fr/annonce/location-maison-sainte-marie-de-re-17740-r209406221": {
+    state:"indisponible", kind:"excluded", status:"Indisponible · dates testées",
+    availability:"PAP, 28/11/2026 : dates 10–17/07/2027 et 6 adultes saisies. Message : « La période indiquée n'est pas disponible. »",
+    waters:"6 pers. · 3 chambres · 2 salles d’eau · 3 WC", beds:"2 doubles + 2 simples ; chambre des lits simples non identifiée",
+    parking:"Garage pour vélos ; stationnement automobile et dimensions non prouvés", comment:"Indisponible malgré une configuration plausible. Aucun devis final obtenu.",
+    priceNote:"Tarifs juillet 1 250–1 450 € + ménage 195 € ; taxe exclue, montant inconnu"
+  },
+  "https://www.booking.com/hotel/fr/opaline-maison-spacieuse-proche-plage.fr.html": {
+    state:"disponible", kind:"excluded", status:"Disponible · 2 068 €, hors budget",
+    availability:"Booking, 28/11/2026 : 10–17/07/2027 et 6 adultes conservés ; offre maison et bouton « Réserver » affichés.",
+    price:2068, priceText:"2 068 € tout compris", night:295.43,
+    priceNote:"Taxes et frais compris ; aucun supplément obligatoire détaillé",
+    waters:"8 pers. · 3 chambres · 2 salles de bain · WC non comptés", beds:"Ch. 1 : 1 double ; ch. 2 : 2 simples + 1 double ; ch. 3 : 2 simples",
+    parking:"Parking privé gratuit sur place ; garage/rangement vélo non signalé", comment:"Disponibilité confirmée, mais budget dépassé et nombre de WC non explicite."
+  },
+  "https://www.iledereloc.com/maison-location.php?id=5095": {
+    state:"non vérifiable", kind:"confirm", status:"Non vérifiable · 2027 non chiffré",
+    availability:"IleDeReLoc, 28/11/2026 : calendrier mis à jour le 19/10/2026 ; cases vides du 12 au 16 juillet, sans confirmation possible ni tarif 2027.",
+    waters:"6 pers. · 3 chambres · 1 douche · 1 bain · 2 WC", beds:"Chambres : lit 160, lit 140 et 2 lits simples séparés",
+    price:1900, priceText:"2026 : 1 900 € + frais inconnus", night:271.43,
+    parking:"Aucun parking annoncé ; cabanon cité", comment:"Tarif 2027 absent : les cases libres ne prouvent ni réservation ni montant."
+  },
+  "https://www.booking.com/hotel/fr/la-couarde-sur-mer-maison-pour-6-personnes.fr.html": {
+    state:"indisponible", kind:"excluded", status:"Indisponible · dates testées",
+    availability:"Booking, 28/11/2026 : aucune disponibilité proposée du samedi 10 au samedi 17 juillet 2027.",
+    waters:"6 pers. · 2 chambres · sanitaires non repris lors du test", price:Infinity, priceText:"Aucun devis", night:Infinity,
+    comment:"Indisponible ; demeure non conforme avec seulement 2 chambres."
+  },
+  "https://www.airbnb.fr/rooms/1426118616414287080": {
+    state:"disponible", kind:"excluded", status:"Disponible · 5 341,42 €, hors budget",
+    availability:"Airbnb, 28/11/2026 : 10–17/07/2027 et 6 adultes ; détail du prix ouvert et bouton « Réserver » présent.",
+    price:5341.42, priceText:"5 341,42 €", night:736,
+    priceNote:"7 × 736 € = 5 152 € + 189,42 € de taxes ; aucun autre frais dans le devis ouvert",
+    waters:"6 pers. · 3 chambres · 2 salles de bain · WC non comptés", beds:"3 lits doubles, aucun lit simple documenté",
+    parking:"Stationnement gratuit sur place ; garage/rangement vélo non annoncé", comment:"Disponible, mais largement hors budget et sans chambre à lits simples."
+  },
+  "https://www.iledereloc.com/maison-location.php?id=4044": {
+    state:"indisponible", kind:"excluded", status:"Indisponible · calendrier réservé",
+    availability:"IleDeReLoc, 28/11/2026 : calendrier mis à jour le même jour ; chaque jour du 10 au 17 juillet est marqué réservé.",
+    price:2040, priceText:"2 040 € + taxe", night:291.43,
+    priceNote:"3–31/07 : 1 980 € + frais dossier 60 € + taxe en sus ; ménage inclus",
+    parking:"Parking privé ; garage donnant sur le jardin, annoncé pour vélos", comment:"Correction : l’ancien tarif de 855 € était celui d’une autre période."
+  },
+  "https://www.iledereloc.com/maison-location.php?id=6142": {
+    state:"indisponible", kind:"excluded", status:"Indisponible · calendrier réservé",
+    availability:"IleDeReLoc, 28/11/2026 : calendrier mis à jour le 19/11/2026 ; 10–16 juillet réservés, départ du 17.",
+    price:2300, priceText:"2 300 € + taxe", night:328.57,
+    priceNote:"03/07–27/08 : 2 200 € + ménage obligatoire 100 € + taxe de séjour",
+    parking:"Garage privé en sous-sol ; dimensions et place automobile à confirmer", comment:"Indisponible et budget dépassé."
+  },
+  "https://www.iledereloc.com/maison-location.php?id=8322": {
+    state:"indisponible", kind:"excluded", status:"Indisponible · calendrier réservé",
+    availability:"IleDeReLoc, 28/11/2026 : calendrier mis à jour le 11/09/2026 ; 10–17 juillet entièrement réservés.",
+    price:1498, priceText:"1 099–1 498 €", night:214,
+    priceNote:"Taxe comprise ; ménage de 150 € payé à l’arrivée et remboursé si nettoyage correct ; pas de tarif daté 2027",
+    parking:"Aucun parking ni garage annoncé", comment:"Indisponible sur la semaine demandée."
+  },
+  "https://www.abritel.fr/location-vacances/p1760066": {
+    state:"indisponible", kind:"excluded", status:"Indisponible · Abritel",
+    availability:"Abritel, 28/11/2026 : « La date d'arrivée sélectionnée pour cet hébergement n'est pas disponible » pour 10–17/07 et 6 personnes.",
+    price:Infinity, priceText:"Aucun devis", night:Infinity,
+    parking:"Garage privé/parking couvert ; une photo montre une porte de garage", comment:"Indisponible ; lits et WC restent insuffisamment détaillés."
+  },
+  "https://www.abritel.fr/location-vacances/p6135703a": {
+    state:"indisponible", kind:"excluded", status:"Indisponible · Abritel",
+    availability:"Abritel, 28/11/2026 : date d’arrivée non disponible pour les dates et 6 voyageurs.",
+    waters:"6 pers. · 3 chambres · 1 salle de bain · 1 WC séparé", beds:"1 grand lit ; 2 lits une place ; lits superposés dans la troisième chambre",
+    price:Infinity, priceText:"Aucun devis", night:Infinity,
+    parking:"Pas de place privée ; jardin clos et porche de rangement pour vélos", comment:"Correction : ni parking privé, ni second WC. Indisponible en outre."
+  },
+  "https://www.iledereloc.com/maison-location.php?id=9476": {
+    state:"indisponible", kind:"excluded", status:"Indisponible · calendrier réservé",
+    availability:"IleDeReLoc, 28/11/2026 : calendrier mis à jour le 21/11/2026 ; 10–17 juillet réservés.",
+    price:1685, priceText:"1 685 € connu pour 2026", night:240.71,
+    priceNote:"1 590 € + ménage obligatoire 95 € ; taxe non chiffrée ; aucune valeur 2027",
+    beds:"3 lits doubles ; aucun lit simple confirmé", parking:"Aucun parking annoncé", comment:"Correction : les sommiers séparables ou lits simples n’étaient pas attestés."
+  },
+  "https://www.abritel.fr/location-vacances/p6338662a": {
+    state:"disponible", kind:"excluded", status:"Disponible · 2 247 €, 1 WC",
+    availability:"Abritel, 28/11/2026 : « Vos dates sont disponibles » pour 10–17/07 et 6 personnes ; devis affiché.",
+    price:2247, priceText:"2 247 € tout compris", night:321,
+    priceNote:"Taxes et frais compris ; aucun supplément obligatoire visible",
+    waters:"6 pers. · 3 chambres · 1 salle de bain · 1 WC", beds:"2 chambres doubles + une chambre à 2 lits simples jumeaux",
+    parking:"1 ou 2 voitures dans le jardin ; galerie montrant une porte de garage", comment:"Disponible, mais plafond dépassé et seulement 1 WC."
+  },
+  "https://www.iledereloc.com/maison-location.php?id=1766": {
+    state:"non vérifiable", kind:"confirm", status:"Non vérifiable · calendrier incomplet",
+    availability:"IleDeReLoc, 28/11/2026 : 10–16 juillet vides, 17 en début de réservation ; une case vide ne confirme rien et aucun tarif n’est daté 2027.",
+    waters:"3 chambres · 1 douche · 1 WC", beds:"1 double + 4 lits simples + 1 lit enfant",
+    price:700, priceText:"Historique : 700 € / sem.", night:100,
+    priceNote:"Tarif sans année ; frais et taxe non affichés", parking:"Aucun parking automobile ; cour avec abri vélo",
+    comment:"Correction : quatre lits simples sont bien indiqués, mais le WC et le parking restent bloquants."
+  },
+  "https://www.iledereloc.com/maison-location.php?id=8186": {
+    state:"indisponible", kind:"excluded", status:"Indisponible · calendrier réservé",
+    availability:"IleDeReLoc, 28/11/2026 : calendrier mis à jour le même jour ; 10–17 juillet tous marqués réservés.",
+    waters:"3 chambres · 1 salle d’eau · 1 WC documenté", parking:"Parking privé annoncé ; aucune photo clairement attribuée",
+    priceNote:"À partir de 835 € ; ménage et linge obligatoires selon une rubrique contradictoire ; montants absents"
+  },
+  "https://www.iledereloc.com/maison-location.php?id=5672": {
+    state:"indisponible", kind:"excluded", status:"Indisponible · calendrier réservé",
+    availability:"IleDeReLoc, 28/11/2026 : 10–17 juillet entièrement réservés.",
+    waters:"3 chambres + mezzanine · 1 douche · 1 bain · 1 WC", beds:"3 lits doubles, 4 simples, canapé-lit",
+    price:1920, priceText:"2025 : 1 920 € / sem.", night:274.29,
+    priceNote:"Été 2025 ; ménage et taxe annoncés inclus ; aucun tarif 2027",
+    parking:"Place privée, prise VE, garage vélo sécurisé", comment:"Indisponible et tarif daté 2025, donc inutilisable pour 2027."
+  },
+  "https://www.iledereloc.com/maison-location.php?id=5422": {
+    state:"indisponible", kind:"excluded", status:"Indisponible · calendrier réservé",
+    availability:"IleDeReLoc, 28/11/2026 : 10–16 juillet réservés ; fin de réservation le 17.",
+    waters:"3 chambres · 1 douche · 1 WC", beds:"1 double + 4 lits simples",
+    price:1650, priceText:"1 650 € + frais", night:235.71,
+    priceNote:"Tarif 2027 du 10/07 au 28/08 ; ménage, taxe et autres frais non affichés",
+    parking:"Parking non annoncé ; cour d’entrée et préau vélo", comment:"Tarif 2027 réel mais semaine précisément indisponible."
+  },
+  "https://www.iledereloc.com/maison-location.php?id=930": {
+    state:"indisponible", kind:"excluded", status:"Indisponible · 2 730 € avant taxe",
+    availability:"IleDeReLoc, 28/11/2026 : 10–17 juillet marqués réservés.",
+    price:2730, priceText:"2 730 € + taxe", night:390,
+    priceNote:"Tarif 2027 : 2 620 € + ménage obligatoire 110 € ; taxe de séjour en sus",
+    comment:"Correction du total avant taxe. Indisponible en plus du dépassement budgétaire."
+  },
+  "https://www.iledereloc.com/maison-location.php?id=6934": {
+    state:"indisponible", kind:"excluded", status:"Indisponible pour 7 nuits",
+    availability:"IleDeReLoc, 28/11/2026 : règle de la fiche, location de 2 semaines minimum pendant les vacances d’été ; 7 nuits refusées indépendamment d’un calendrier vierge.",
+    price:3000, priceText:"3 000 € + taxe minimum", night:214.29,
+    priceNote:"1 500 €/semaine en haute saison ; durée minimale 2 semaines = 3 000 € + taxe ; ménage conditionnel 120 €",
+    comment:"Cette règle rend impossible le séjour demandé, en plus du second WC manquant."
+  },
+  "https://www.abritel.fr/location-vacances/p1956052": {
+    state:"indisponible", kind:"excluded", status:"Indisponible · Abritel",
+    availability:"Abritel, 28/11/2026 : hébergement non disponible pour les dates de voyage saisies.",
+    price:Infinity, priceText:"Aucun devis", night:Infinity,
+    priceNote:"Ménage et linge de maison annoncés inclus", comment:"Indisponible ; le parking public reste non garanti."
+  },
+  "https://www.iledereloc.com/maison-location.php?id=6907": {
+    state:"non vérifiable", kind:"confirm", status:"Annonce expirée · retirée",
+    availability:"IleDeReLoc, 28/11/2026 : « Cette annonce a expiré. Elle n'est plus en ligne. » Aucun calendrier ni devis.",
+    waters:"3 chambres · 2 salles d’eau · 2 WC", beds:"Chaque chambre avec 1 lit double 160 ; aucun lit simple vu",
+    price:Infinity, priceText:"Obsolète", night:Infinity,
+    priceNote:"Anciens ménage et linge inclus en juillet/août ; taxe exclue ; aucun prix actuel",
+    parking:"Parking/garage non présent sur la page expirée", comment:"Annonce retirée du marché : la fourchette ancienne est supprimée de l’évaluation."
+  }
+};
+
+offers.forEach((offer) => Object.assign(offer, browserVerification[offer.url] ?? {}));
+const originalComments = Object.fromEntries(offers.map((offer) => [offer.url, offer.comment]));
+
+const commentStorageKey = "iledere-personal-comments-v1";
+const selectionStorageKey = "iledere-export-selection-v1";
+const rankStorageKey = "iledere-ranking-v1";
+let commentOverrides = {};
+let selectedUrls = new Set();
+let exportOnly = false;
+let embeddedState;
+try {
+  const embedded = document.querySelector("#embedded-comments")?.textContent;
+  if (embedded) {
+    embeddedState = JSON.parse(embedded);
+    commentOverrides = embeddedState.comments || {};
+    selectedUrls = new Set(embeddedState.selected || []);
+    exportOnly = embeddedState.exportOnly === true;
+  } else {
+    commentOverrides = JSON.parse(localStorage.getItem(commentStorageKey) || "{}");
+    selectedUrls = new Set(JSON.parse(localStorage.getItem(selectionStorageKey) || "[]"));
+  }
+} catch (error) {
+  commentOverrides = {};
+  selectedUrls = new Set();
+  console.error("Impossible de charger les préférences enregistrées.", error);
+}
+const initialRankOrder = [...offers]
+  .sort((a, b) => a.price.toString().localeCompare(b.price.toString(), "fr", {numeric:true}) || a.priority-b.priority)
+  .map((offer) => offer.url);
+let rankOrder = [...initialRankOrder];
+let rankLoadError = false;
+try {
+  const savedRanks = embeddedState ? embeddedState.ranks : JSON.parse(localStorage.getItem(rankStorageKey) || "null");
+  if (savedRanks != null) {
+    if (!Array.isArray(savedRanks) || savedRanks.some((url) => typeof url !== "string") || new Set(savedRanks).size !== savedRanks.length) {
+      throw new Error("Classement enregistré invalide.");
+    }
+    rankOrder = savedRanks.filter((url) => initialRankOrder.includes(url));
+    rankOrder.push(...initialRankOrder.filter((url) => !rankOrder.includes(url)));
+  }
+} catch (error) {
+  rankLoadError = true;
+  console.error("Impossible de charger le classement enregistré.", error);
+}
+offers.forEach((offer) => {
+  if (typeof commentOverrides[offer.url] === "string") offer.comment = commentOverrides[offer.url];
+});
+if (exportOnly) {
+  offers.splice(0, offers.length, ...offers.filter((offer) => selectedUrls.has(offer.url)));
+  document.body.classList.add("exported-view");
+  const stats = document.querySelectorAll(".stat b");
+  if (stats[0]) stats[0].textContent = String(offers.length);
+  if (stats[1]) stats[1].textContent = String(offers.filter((offer) => offer.kind === "eligible").length);
+  document.querySelector("#rank-instructions").textContent = "classement conservé à l’export";
+}
+
+const tbody = document.querySelector("#rows"), filter = document.querySelector("#filter"), count = document.querySelector("#count");
+const saveStatus = document.querySelector("#save-status");
+const selectionCount = document.querySelector("#selection-count");
+if (rankLoadError) saveStatus.textContent = "Impossible de charger le classement enregistré ; classement initial affiché.";
+let data=[...offers], key="price", asc=false;
+const safe=v=>String(v??"").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;");
+const money=v=>Number.isFinite(v)?`${Math.round(v)} €`:"—";
+function current() {
+  if(filter.value==="eligible") return data.filter(x=>x.kind==="eligible");
+  if(filter.value==="available") return data.filter(x=>x.state==="disponible");
+  if(filter.value==="unavailable") return data.filter(x=>x.state==="indisponible");
+  if(filter.value==="confirm") return data.filter(x=>x.kind==="confirm");
+  if(filter.value==="excluded") return data.filter(x=>x.kind==="excluded");
+  if(filter.value==="budget") return data.filter(x=>x.price<=1850);
+  if(filter.value==="priority") return data.filter(x=>["Sainte-Marie-de-Ré","La Couarde-sur-Mer","Saint-Martin-de-Ré","Le Bois-Plage-en-Ré"].includes(x.location));
+  return data;
+}
+function row(x) {
+  const index = offers.indexOf(x);
+  const selected = selectedUrls.has(x.url) ? "checked" : "";
+  const rank = rankOrder.indexOf(x.url) + 1;
+  const rankControl = exportOnly ? `<strong>${rank}</strong>` : `<select class="rank-select" data-index="${index}" aria-label="Rang : ${safe(x.title).replaceAll('"', "&quot;")}">${rankOrder.map((_, i) => `<option value="${i + 1}" ${i + 1 === rank ? "selected" : ""}>${i + 1}</option>`).join("")}</select>`;
+  const streetView = `<p><b>Street View :</b> ${safe(x.streetView)}${x.streetViewUrl ? ` <a href="${safe(x.streetViewUrl)}" target="_blank" rel="noopener">Voir la vue</a>` : ""}</p>`;
+  const reviews = x.reviews ? `<strong>${safe(x.reviews.rating)}</strong><span>${safe(x.reviews.summary)}</span>` : "Avis non vérifiés.";
+  return `<tr><td class="rank-cell" data-label="Rang">${rankControl}</td><td class="listing" data-label="Annonce"><label class="selection-label"><input class="export-selection" type="checkbox" data-url="${safe(x.url)}" ${selected}> Inclure dans l’export</label><strong><a href="${x.url}" target="_blank" rel="noopener">${safe(x.title)}</a></strong><span class="muted">${safe(x.source)}</span><details><summary>Disponibilité & sources</summary><p>${safe(x.availability)}</p><p>other_sources : ${x.otherSources.length?safe(x.otherSources.join(", ")):"aucune source en doublon trouvée"}</p><p><a href="${x.url}" target="_blank" rel="noopener">Ouvrir la source directe</a></p></details></td><td data-label="Localisation">${safe(x.location)}</td><td data-label="Statut"><span class="status ${x.kind==="confirm"?"confirm":""}">${safe(x.status)}</span></td><td data-label="Capacité & eaux">${safe(x.waters)}</td><td data-label="Configuration lits">${safe(x.beds)}</td><td class="money" data-label="Prix total"><strong>${safe(x.priceText)}</strong><span class="muted">${safe(x.priceNote)}</span></td><td class="money" data-label="Prix / nuit"><strong>${money(x.night)}</strong><span class="muted">moyenne / 7 nuits</span></td><td data-label="Parking & preuves">${safe(x.parking)}${streetView}</td><td data-label="Extérieur, vélos & rangement">${safe(x.outside)}<p><b>Rangement :</b> ${safe(x.storage)}</p></td><td data-label="Avis clients">${reviews}</td><td data-label="Commentaire"><div class="comment-text">${safe(x.comment)}</div><button class="action-button edit-comment" type="button" data-index="${index}">Modifier</button><div class="comment-editor" hidden><textarea aria-label="Commentaire pour ${safe(x.title)}">${safe(x.comment)}</textarea><div class="comment-actions"><button class="action-button primary save-comment" type="button" data-index="${index}">Enregistrer</button><button class="action-button cancel-comment" type="button">Annuler</button></div></div></td></tr>`;
+}
+function updateSelectionCount() {
+  const total = selectedUrls.size;
+  selectionCount.textContent = `${total} annonce${total > 1 ? "s" : ""} cochée${total > 1 ? "s" : ""}`;
+}
+function render(){ const visible=current(); tbody.innerHTML=visible.map(row).join(""); count.textContent=`${visible.length} piste${visible.length===1?"":"s"}`; updateSelectionCount(); }
+function persistSelection() {
+  try { localStorage.setItem(selectionStorageKey, JSON.stringify([...selectedUrls])); }
+  catch (error) { console.error("Impossible d’enregistrer la sélection.", error); }
+  updateSelectionCount();
+}
+function persistComments() {
+  try {
+    localStorage.setItem(commentStorageKey, JSON.stringify(commentOverrides));
+    saveStatus.textContent = "Commentaires enregistrés dans ce navigateur.";
+  } catch (error) {
+    saveStatus.textContent = "Enregistrement local impossible ; téléchargez le HTML pour conserver vos modifications.";
+    console.error("Impossible d’enregistrer les commentaires.", error);
+  }
+}
+tbody.addEventListener("click", (event) => {
+  const edit = event.target.closest(".edit-comment");
+  if (edit) {
+    const cell = edit.closest("td");
+    cell.querySelector(".comment-editor").hidden = false;
+    edit.hidden = true;
+    cell.querySelector("textarea").focus();
+    return;
+  }
+  const cancel = event.target.closest(".cancel-comment");
+  if (cancel) {
+    const cell = cancel.closest("td");
+    cell.querySelector(".comment-editor").hidden = true;
+    cell.querySelector(".edit-comment").hidden = false;
+    return;
+  }
+  const save = event.target.closest(".save-comment");
+  if (save) {
+    const offer = offers[Number(save.dataset.index)];
+    const cell = save.closest("td");
+    const value = cell.querySelector("textarea").value.trim();
+    offer.comment = value;
+    commentOverrides[offer.url] = value;
+    cell.querySelector(".comment-text").textContent = value;
+    cell.querySelector(".comment-editor").hidden = true;
+    cell.querySelector(".edit-comment").hidden = false;
+    persistComments();
+  }
+});
+tbody.addEventListener("change", (event) => {
+  const rankSelect = event.target.closest(".rank-select");
+  if (rankSelect) {
+    const offer = offers[Number(rankSelect.dataset.index)];
+    const target = Number(rankSelect.value) - 1;
+    const previous = offer ? rankOrder.indexOf(offer.url) : -1;
+    if (previous < 0 || !Number.isInteger(target) || target < 0 || target >= rankOrder.length) {
+      saveStatus.textContent = "Impossible de modifier ce rang.";
+      console.error("Rang ou annonce invalide.", rankSelect.value);
+      render();
+      return;
+    }
+    rankOrder.splice(previous, 1);
+    rankOrder.splice(target, 0, offer.url);
+    try {
+      localStorage.setItem(rankStorageKey, JSON.stringify(rankOrder));
+      saveStatus.textContent = "Classement enregistré dans ce navigateur.";
+    } catch (error) {
+      saveStatus.textContent = "Enregistrement du classement impossible ; téléchargez le HTML pour le conserver.";
+      console.error("Impossible d’enregistrer le classement.", error);
+    }
+    sortData();
+    render();
+    return;
+  }
+  const checkbox = event.target.closest(".export-selection");
+  if (!checkbox) return;
+  if (checkbox.checked) selectedUrls.add(checkbox.dataset.url);
+  else selectedUrls.delete(checkbox.dataset.url);
+  persistSelection();
+});
+function sortData() {
+  const d=asc?1:-1;
+  data.sort((a,b)=>key==="rank" ? d*(rankOrder.indexOf(a.url)-rankOrder.indexOf(b.url)) : key==="location"?d*a.location.localeCompare(b.location,"fr") : d*((a[key]??"").toString()).localeCompare((b[key]??"").toString(),"fr",{numeric:true}) || a.priority-b.priority);
+}
+function sort(k){
+  asc=k===key?!asc:true; key=k;
+  sortData();
+  render();
+}
+document.querySelectorAll("[data-sort]").forEach(b=>b.addEventListener("click",()=>sort(b.dataset.sort)));
+filter.addEventListener("change",render);
+document.querySelector("#select-visible").addEventListener("click", () => {
+  current().forEach((offer) => selectedUrls.add(offer.url));
+  persistSelection();
+  render();
+});
+document.querySelector("#clear-selection").addEventListener("click", () => {
+  selectedUrls.clear();
+  persistSelection();
+  render();
+  saveStatus.textContent = "Toutes les annonces ont été décochées.";
+});
+document.querySelector("#reset-comments").addEventListener("click", () => {
+  if (!confirm("Effacer tous vos commentaires personnalisés ?")) return;
+  commentOverrides = {};
+  document.querySelector("#embedded-comments")?.remove();
+  try { localStorage.removeItem(commentStorageKey); } catch (error) { console.error("Impossible d’effacer le stockage local.", error); }
+  offers.forEach((offer) => { offer.comment = originalComments[offer.url] ?? ""; });
+  render();
+  saveStatus.textContent = "Commentaires personnalisés effacés.";
+});
+document.querySelector("#export-html").addEventListener("click", () => {
+  if (selectedUrls.size === 0) {
+    saveStatus.textContent = "Cochez au moins une annonce avant de télécharger le fichier.";
+    return;
+  }
+  const clone = document.documentElement.cloneNode(true);
+  clone.querySelector("body")?.classList.add("exported-view");
+  clone.querySelector("#embedded-comments")?.remove();
+  const embedded = document.createElement("script");
+  embedded.id = "embedded-comments";
+  embedded.type = "application/json";
+  embedded.textContent = JSON.stringify({
+    comments: commentOverrides,
+    selected: [...selectedUrls],
+    ranks: rankOrder,
+    exportOnly: true
+  }).replaceAll("<", "\\u003c");
+  clone.querySelector("script").before(embedded);
+  const source = "<!doctype html>\\n" + clone.outerHTML;
+  const blob = new Blob([source], { type: "text/html;charset=utf-8" });
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(blob);
+  link.download = `iledere-${selectedUrls.size}-annonces.html`;
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+  saveStatus.textContent = `Fichier HTML préparé avec ${selectedUrls.size} annonce${selectedUrls.size > 1 ? "s" : ""}.`;
+});
+sort(exportOnly ? "rank" : "price");
+</script>
+
+
+</body></html>
